@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thadickal V. Joydas &ndash; Marine Environmental Scientist</title>
+<meta name="description" content="Dr. Thadickal V. Joydas, marine environmental scientist and benthic ecologist at the National Center for Wildlife, Saudi Arabia. Research, publications, awards and research cruises in the Red Sea and Arabian Gulf.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --abyss: #0E2A3A;      /* deep water: sidebar */
+  --shelf: #163F52;      /* hover / active on dark */
+  --seagrass: #2F6F6A;   /* links and headings accents */
+  --sand: #D9C7A0;       /* sediment: small highlights on dark */
+  --paper: #F6F8F7;      /* page background */
+  --ink: #1C2529;        /* body text */
+  --muted: #5B6A70;
+  --line: #D5DEDD;
+  --serif: "Literata", Georgia, "Times New Roman", serif;
+  --sans: "Public Sans", "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 var(--sans); }
+a { color: var(--seagrass); text-underline-offset: 2px; }
+a:hover { color: var(--abyss); }
+:focus-visible { outline: 3px solid #E3B65B; outline-offset: 2px; }
+
+/* Sidebar */
+.side { position: fixed; inset: 0 auto 0 0; width: 290px; background: var(--abyss); color: #E6EEF0; overflow-y: auto; padding: 36px 28px 28px; }
+.side .contours { position: absolute; inset: 0; width: 100%; height: 100%; color: #7FB3B8; opacity: .16; pointer-events: none; }
+.side > * { position: relative; }
+.portrait { width: 132px; height: 132px; border-radius: 50%; overflow: hidden; border: 3px solid var(--sand); background: var(--shelf); display: grid; place-items: center; }
+.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.portrait span { font: 600 40px/1 var(--serif); color: var(--sand); }
+.side .name { font: 600 22px/1.25 var(--serif); margin: 18px 0 4px; color: #fff; }
+.side .tag { margin: 0 0 22px; font-size: 14px; color: #B9CBD0; }
+.side nav ul { list-style: none; margin: 0; padding: 0; }
+.side nav a { display: block; padding: 7px 12px; margin: 0 -12px; border-radius: 6px; color: #DCE7EA; text-decoration: none; font-size: 15px; }
+.side nav a:hover { background: var(--shelf); color: #fff; }
+.side nav a[aria-current="page"] { background: var(--shelf); color: #fff; box-shadow: inset 3px 0 0 var(--sand); }
+.side .quick { margin-top: 26px; font-size: 13px; color: #9FB6BC; }
+.side .quick a { color: #DCE7EA; }
+.menu-btn { display: none; }
+
+/* Main */
+main { margin-left: 290px; padding: 56px 56px 72px; }
+.page { max-width: 820px; scroll-margin-top: 56px; }
+.js .page { display: none; }
+.js .page.current { display: block; }
+h1 { font: 600 clamp(30px, 4vw, 42px)/1.15 var(--serif); color: var(--abyss); margin: 0 0 20px; letter-spacing: -0.01em; }
+h2 { font: 600 23px/1.3 var(--serif); color: var(--abyss); margin: 38px 0 12px; }
+h3 { font: 600 18px/1.35 var(--sans); color: var(--seagrass); margin: 26px 0 8px; }
+p, li { max-width: 72ch; }
+ul { padding-left: 1.2em; }
+li { margin: 4px 0; }
+.muted { color: var(--muted); font-size: 14px; }
+mark.todo { background: #FFF1C2; color: #6B4E00; padding: 0 3px; border-radius: 3px; }
+
+/* Home */
+.intro .role { font: 400 20px/1.5 var(--serif); color: #33454C; max-width: 34em; margin: 0; }
+.posts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; margin-top: 28px; border-top: 2px solid var(--abyss); }
+.post h2 { font: 600 14px/1 var(--sans); color: var(--seagrass); margin: 16px 0 6px; }
+.post p { margin: 0; font-size: 15px; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 30px 0 0; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.facts dt { font: 600 26px/1.1 var(--serif); color: var(--abyss); }
+.facts dd { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+.button { display: inline-block; background: var(--abyss); color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 6px; font-weight: 600; }
+.button:hover { background: var(--seagrass); color: #fff; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; margin: 14px 0 22px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+th { background: #E8EFEE; color: var(--abyss); font-weight: 600; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td:first-child { white-space: nowrap; color: var(--muted); }
+
+/* Publications */
+.search { display: block; margin: 4px 0 6px; }
+.search span { display: block; font-size: 14px; color: var(--muted); margin-bottom: 4px; }
+.search input { width: 100%; max-width: 480px; font: inherit; padding: 9px 12px; border: 1px solid #B8C7C6; border-radius: 6px; background: #fff; }
+details { border-top: 1px solid var(--line); }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; padding: 10px 0; font: 600 18px/1.3 var(--serif); color: var(--abyss); }
+summary::marker { color: var(--seagrass); }
+ol.pubs { margin: 0 0 14px; padding-left: 2.6em; font-size: 15px; }
+ol.pubs li { margin: 0 0 10px; padding-left: 4px; overflow-wrap: anywhere; }
+ol.pubs li::marker { color: var(--muted); font-weight: 600; }
+.pubs strong { color: var(--abyss); }
+
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); max-width: 820px; }
+
+/* Small screens */
+@media (max-width: 860px) {
+  .side { position: sticky; inset: auto; top: 0; width: auto; padding: 12px 18px; z-index: 5; overflow: visible; }
+  .side .contours, .side .portrait, .side .tag, .side .quick { display: none; }
+  .side .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .side .name { margin: 0; font-size: 18px; }
+  .menu-btn { display: inline-block; background: var(--shelf); color: #fff; border: 1px solid #2E5A6E; border-radius: 6px; padding: 7px 12px; font: 600 14px var(--sans); }
+  .side nav { display: none; padding: 10px 0 4px; }
+  .side.open nav { display: block; }
+  main { margin-left: 0; padding: 28px 20px 56px; }
+  .page { scroll-margin-top: 90px; }
+  .posts { grid-template-columns: 1fr; }
+  .facts { grid-template-columns: 1fr 1fr; }
+}
+@media print {
+  .side, .search, #pubcount { display: none !important; }
+  main { margin: 0; padding: 0; }
+  .js .page { display: block; }
+}
+</style>
+</head>
+<body>
+<header class="side" id="side">
+  <svg class="contours" viewBox="0 0 300 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="0.8"><path d="M175.9,520.0 L175.4,523.0 L173.8,525.7 L171.3,528.1 L168.3,530.1 L165.2,531.6 L162.3,533.0 L159.9,534.4 L158.0,536.0 L156.3,538.0 L154.6,540.3 L152.7,542.7 L150.2,545.1 L147.2,547.0 L143.7,548.3 L140.0,548.9 L136.2,548.8 L132.5,548.1 L129.1,547.0 L125.7,545.6 L122.6,544.1 L119.6,542.5 L116.8,540.6 L114.4,538.5 L112.5,536.0 L111.3,533.2 L110.9,530.4 L111.1,527.5 L111.8,524.8 L112.5,522.3 L113.0,520.0 L113.1,517.7 L112.7,515.4 L111.9,512.7 L111.2,509.7 L110.9,506.6 L111.4,503.4 L112.9,500.5 L115.4,498.1 L118.6,496.4 L122.3,495.4 L126.1,495.0 L129.9,495.0 L133.4,495.2 L136.7,495.2 L140.0,495.2 L143.3,495.2 L146.6,495.2 L149.9,495.5 L153.2,496.3 L156.3,497.4 L159.0,499.0 L161.5,500.9 L163.6,503.0 L165.7,505.0 L167.8,507.1 L170.0,509.3 L172.2,511.6 L174.1,514.2 L175.4,517.0 L175.9,520.0Z"/><path d="M208.9,520.0 L208.0,525.7 L206.6,531.3 L204.8,536.8 L202.7,542.3 L199.9,547.7 L196.2,552.7 L191.4,557.0 L185.5,560.4 L178.6,562.5 L171.3,563.3 L164.0,563.2 L157.2,562.5 L151.1,561.8 L145.5,561.8 L140.0,562.7 L134.2,564.5 L127.6,566.7 L120.2,568.8 L112.1,570.1 L103.9,570.0 L96.3,568.1 L89.7,564.7 L84.7,559.9 L81.1,554.2 L78.8,548.3 L77.4,542.3 L76.4,536.5 L75.7,530.9 L75.2,525.5 L75.0,520.0 L75.7,514.6 L77.3,509.3 L80.1,504.4 L83.9,500.0 L88.2,496.1 L92.7,492.5 L97.1,489.1 L101.0,485.4 L104.8,481.3 L108.7,476.7 L113.2,471.9 L118.7,467.5 L125.1,464.0 L132.4,462.0 L140.0,461.8 L147.4,463.5 L154.2,466.7 L160.0,470.8 L165.0,475.1 L169.5,479.2 L173.9,482.6 L178.7,485.6 L184.1,488.2 L189.9,491.0 L195.7,494.3 L200.9,498.3 L205.0,503.1 L207.7,508.5 L208.9,514.2 L208.9,520.0Z"/><path d="M241.6,520.0 L241.6,528.5 L240.6,537.1 L238.9,545.7 L236.6,554.4 L233.2,563.1 L228.4,571.4 L221.6,578.8 L212.9,584.8 L202.4,588.7 L190.9,590.5 L179.2,590.4 L168.0,588.9 L157.8,587.0 L148.6,585.6 L140.0,585.3 L131.3,586.3 L121.9,588.2 L111.5,590.2 L100.3,591.4 L88.8,591.0 L77.9,588.3 L68.6,583.5 L61.3,576.7 L56.1,568.7 L52.9,560.3 L50.8,551.8 L49.2,543.6 L47.7,535.7 L46.1,527.9 L44.8,520.0 L44.3,512.0 L45.2,503.9 L47.8,496.0 L52.2,488.7 L57.9,482.1 L64.3,476.0 L71.0,470.3 L77.5,464.4 L83.9,458.2 L90.6,451.5 L98.1,444.6 L106.8,438.3 L117.0,433.3 L128.3,430.6 L140.0,430.8 L151.3,433.8 L161.4,439.3 L169.9,446.3 L176.8,453.9 L182.5,461.0 L188.0,467.2 L193.9,472.1 L200.7,476.3 L208.5,480.2 L216.8,484.5 L224.9,489.8 L231.8,496.1 L237.0,503.5 L240.2,511.6 L241.6,520.0Z"/><path d="M281.4,520.0 L280.6,531.8 L276.4,543.2 L268.8,553.5 L258.7,562.3 L247.4,569.6 L236.1,575.9 L225.9,581.8 L217.0,588.4 L209.1,596.1 L201.3,605.0 L192.6,614.5 L182.1,623.7 L169.5,631.2 L155.2,635.8 L140.0,636.9 L125.0,634.4 L111.1,628.8 L98.9,621.3 L88.3,612.9 L78.8,604.7 L69.9,597.2 L60.9,590.3 L51.7,583.6 L42.6,576.6 L34.2,568.9 L27.2,560.2 L22.0,550.7 L18.7,540.6 L16.9,530.4 L15.8,520.0 L14.8,509.5 L13.5,498.5 L12.3,486.8 L11.8,474.3 L13.2,461.4 L17.6,448.9 L25.7,437.7 L37.6,429.0 L52.4,423.5 L68.9,421.5 L85.7,422.5 L101.6,425.4 L115.8,429.0 L128.4,431.9 L140.0,433.4 L151.4,433.3 L163.3,432.1 L176.2,430.8 L189.9,430.4 L203.6,431.8 L216.8,435.4 L228.7,441.2 L238.9,448.7 L247.6,457.4 L255.3,466.8 L262.2,476.5 L268.7,486.5 L274.6,497.1 L279.1,508.3 L281.4,520.0Z"/><path d="M305.9,520.0 L304.4,533.8 L302.0,547.6 L298.0,561.1 L291.4,573.9 L282.1,585.6 L270.2,595.7 L256.5,603.9 L242.1,610.7 L227.8,616.7 L214.3,622.9 L201.2,630.0 L188.0,638.2 L173.7,647.0 L157.8,655.3 L140.0,661.5 L121.0,664.3 L102.1,662.6 L84.6,656.4 L69.7,646.3 L58.0,633.7 L49.0,620.2 L41.8,607.2 L35.0,595.6 L27.2,585.6 L17.8,576.4 L6.9,567.4 L-4.5,557.6 L-15.0,546.4 L-23.3,533.7 L-28.3,520.0 L-29.6,505.7 L-27.7,491.5 L-23.3,477.5 L-17.3,464.0 L-10.3,450.6 L-2.1,437.4 L7.4,424.5 L19.1,412.6 L33.3,402.5 L50.1,395.4 L68.7,391.9 L88.2,392.4 L107.1,396.3 L124.5,402.3 L140.0,408.8 L153.9,414.3 L167.2,417.8 L181.1,418.9 L196.6,418.2 L214.2,417.2 L233.2,417.4 L252.5,420.1 L270.4,426.1 L285.3,435.6 L296.3,447.8 L303.1,461.9 L306.5,476.7 L307.3,491.5 L306.9,506.0 L305.9,520.0Z"/><path d="M343.3,520.0 L340.9,536.9 L337.5,553.6 L333.1,570.2 L327.2,586.7 L318.9,602.6 L307.3,617.2 L292.2,629.6 L274.0,639.0 L253.8,645.4 L233.2,649.1 L213.1,651.3 L194.2,653.6 L176.4,657.0 L158.7,662.2 L140.0,668.9 L119.5,675.9 L97.1,681.3 L73.6,683.4 L50.6,680.7 L29.8,672.7 L12.9,659.9 L0.6,643.8 L-7.3,626.1 L-12.0,608.3 L-15.3,591.7 L-18.7,576.5 L-23.4,562.5 L-29.4,548.8 L-35.9,534.8 L-41.6,520.0 L-45.1,504.4 L-45.3,488.5 L-42.1,472.7 L-36.0,457.3 L-27.7,442.5 L-18.3,428.0 L-8.2,413.3 L2.9,398.1 L15.4,382.9 L30.5,368.3 L48.6,355.8 L69.8,347.1 L93.1,343.5 L117.1,345.5 L140.0,352.8 L160.5,364.1 L177.9,377.2 L192.8,390.1 L206.1,401.2 L219.7,409.6 L234.8,415.6 L252.1,420.4 L271.3,425.5 L290.9,432.3 L309.2,441.8 L324.4,454.3 L335.4,469.2 L341.7,485.7 L344.0,502.9 L343.3,520.0Z"/><path d="M363.8,520.0 L352.3,537.9 L339.8,554.0 L328.6,569.0 L320.2,584.2 L314.8,600.7 L311.1,619.4 L306.8,640.2 L299.6,661.8 L287.6,682.6 L270.0,700.2 L247.4,712.9 L221.1,719.8 L193.4,720.8 L165.9,717.2 L140.0,710.5 L116.0,702.5 L93.7,694.2 L72.5,686.1 L52.1,678.0 L32.4,669.0 L14.2,658.5 L-1.8,645.9 L-14.9,631.6 L-25.3,616.1 L-33.7,600.2 L-41.5,584.7 L-50.3,569.5 L-61.2,554.2 L-74.3,538.0 L-88.4,520.0 L-101.2,499.7 L-110.0,477.5 L-112.1,454.5 L-106.0,432.4 L-91.5,413.1 L-70.2,397.8 L-44.4,387.2 L-17.0,380.5 L9.6,376.4 L34.1,373.2 L56.1,369.3 L76.6,363.8 L96.7,357.1 L117.7,350.1 L140.0,344.3 L163.5,341.3 L187.3,341.9 L210.5,346.3 L232.4,353.9 L252.8,363.6 L272.1,374.5 L290.9,385.9 L309.7,397.8 L328.2,410.6 L345.6,425.0 L360.2,441.6 L370.2,460.2 L374.2,480.2 L371.8,500.5 L363.8,520.0Z"/><path d="M405.4,520.0 L417.0,543.3 L424.9,568.4 L426.3,594.4 L419.0,619.4 L402.5,641.3 L378.0,658.3 L348.0,669.8 L315.7,676.1 L284.1,678.7 L255.3,679.8 L229.9,681.6 L207.2,685.5 L185.7,691.8 L163.6,699.8 L140.0,707.9 L114.5,714.0 L87.7,716.8 L60.6,715.5 L34.2,710.2 L8.9,701.7 L-15.4,691.1 L-39.1,679.1 L-62.7,666.0 L-86.0,651.4 L-108.1,634.6 L-127.1,615.1 L-140.7,593.0 L-147.0,568.8 L-144.8,543.9 L-134.7,520.0 L-118.7,498.2 L-99.7,479.2 L-80.9,462.6 L-64.9,447.0 L-52.7,431.0 L-43.8,413.2 L-36.2,393.0 L-27.5,371.2 L-15.0,349.3 L2.6,329.6 L25.5,314.2 L52.5,304.5 L81.8,301.0 L111.4,302.6 L140.0,308.0 L166.9,315.1 L192.4,322.7 L217.2,330.0 L241.7,337.2 L266.0,345.4 L289.5,355.4 L310.9,368.2 L329.1,383.8 L343.6,401.6 L354.8,420.8 L363.7,440.3 L372.2,459.6 L381.7,478.9 L393.0,498.7 L405.4,520.0Z"/><path d="M478.3,520.0 L484.6,549.0 L479.6,577.7 L463.3,604.0 L438.1,626.2 L407.3,643.4 L374.7,656.4 L343.5,666.6 L315.3,675.8 L290.4,685.6 L267.5,696.7 L245.1,708.8 L221.5,720.7 L196.0,730.8 L168.6,737.8 L140.0,741.2 L110.9,741.1 L81.9,738.6 L52.8,734.8 L22.9,730.4 L-8.3,725.5 L-40.8,719.1 L-73.8,709.9 L-105.0,696.5 L-131.8,678.0 L-151.3,654.5 L-161.6,627.4 L-162.3,598.6 L-154.9,570.1 L-142.4,543.7 L-128.6,520.0 L-116.7,498.4 L-108.8,477.7 L-105.2,456.3 L-104.0,433.1 L-102.5,408.0 L-97.6,381.9 L-86.8,356.7 L-69.0,334.3 L-44.8,316.5 L-15.9,304.0 L15.6,296.5 L47.7,292.8 L79.2,291.3 L109.9,290.8 L140.0,290.7 L170.0,291.3 L200.1,293.8 L229.6,299.4 L257.4,309.0 L282.4,322.7 L303.8,339.7 L321.7,358.5 L337.6,377.7 L353.4,396.0 L371.1,413.3 L391.9,430.3 L415.6,448.4 L440.2,469.0 L462.4,492.9 L478.3,520.0Z"/><path d="M446.6,520.0 L449.9,546.1 L447.3,572.2 L439.1,597.7 L426.7,622.1 L411.8,645.5 L395.8,668.7 L379.1,692.2 L360.9,716.3 L340.0,740.2 L314.9,762.4 L284.9,780.4 L250.5,792.1 L213.3,795.9 L175.7,791.8 L140.0,781.2 L107.6,766.9 L78.4,751.8 L51.2,738.7 L23.7,729.0 L-6.1,722.5 L-39.4,717.6 L-75.6,711.6 L-112.6,701.9 L-147.0,686.8 L-175.3,665.6 L-195.0,639.3 L-205.0,609.7 L-206.1,578.9 L-200.4,548.6 L-190.7,520.0 L-179.5,493.1 L-168.1,467.6 L-156.6,442.9 L-144.0,418.9 L-128.6,395.9 L-109.4,375.0 L-86.2,357.0 L-59.8,342.5 L-31.7,331.0 L-3.4,321.2 L23.9,311.5 L50.6,299.8 L77.7,285.4 L107.0,268.5 L140.0,251.1 L177.3,236.1 L217.9,226.8 L259.4,226.1 L298.4,235.4 L331.9,254.1 L357.6,280.4 L375.3,310.9 L386.3,342.6 L393.2,372.8 L399.1,400.3 L406.4,425.1 L416.0,448.2 L427.3,471.1 L438.3,494.9 L446.6,520.0Z"/><path d="M481.4,520.0 L461.6,547.0 L440.5,571.1 L422.0,593.3 L408.2,615.5 L399.6,639.9 L394.3,667.8 L388.9,699.3 L379.6,732.9 L363.1,765.7 L337.9,794.2 L304.4,815.3 L264.8,827.3 L222.4,830.2 L180.1,825.5 L140.0,815.9 L102.7,804.3 L67.5,792.8 L33.4,782.4 L-0.6,772.6 L-34.6,762.0 L-67.8,748.8 L-98.5,731.9 L-125.1,711.0 L-146.6,686.6 L-163.2,660.0 L-176.3,632.7 L-187.8,605.2 L-199.6,577.7 L-212.4,549.6 L-225.2,520.0 L-235.7,488.4 L-240.4,455.3 L-236.3,422.2 L-221.3,391.3 L-195.5,365.0 L-161.0,345.0 L-121.5,331.6 L-81.2,323.5 L-43.4,318.1 L-9.9,312.3 L19.5,303.5 L46.7,290.4 L74.5,273.4 L105.1,254.6 L140.0,237.1 L178.8,224.3 L220.1,218.6 L261.4,221.0 L300.8,231.1 L336.8,247.3 L369.2,267.6 L398.7,290.2 L425.8,314.2 L450.8,339.4 L472.9,366.3 L490.3,395.2 L501.0,426.2 L503.1,458.2 L496.2,490.0 L481.4,520.0Z"/><path d="M568.5,520.0 L586.8,557.6 L591.8,596.8 L581.6,634.8 L557.2,668.6 L521.6,696.3 L479.6,717.4 L435.7,733.0 L393.3,745.1 L354.3,755.9 L318.3,767.1 L284.1,778.9 L249.9,790.6 L214.5,800.4 L177.7,806.8 L140.0,808.6 L102.4,805.9 L65.6,799.9 L29.4,792.2 L-7.1,784.3 L-45.3,776.8 L-86.2,769.1 L-129.6,759.5 L-173.4,745.8 L-214.4,726.0 L-248.1,699.2 L-270.7,666.3 L-280.1,629.2 L-276.3,590.8 L-261.9,553.8 L-241.5,520.0 L-219.9,489.7 L-201.4,461.9 L-188.0,434.7 L-179.5,406.2 L-173.3,375.3 L-165.5,342.4 L-152.6,309.2 L-132.2,278.2 L-103.5,251.8 L-67.9,231.9 L-27.6,218.9 L14.8,211.8 L57.3,208.8 L99.0,208.2 L140.0,208.6 L180.7,210.1 L221.4,213.7 L261.4,221.0 L299.4,233.5 L333.5,251.9 L362.0,275.5 L384.6,302.7 L402.2,331.1 L417.6,358.6 L434.0,384.2 L454.4,408.0 L480.0,431.6 L510.1,457.1 L541.2,486.3 L568.5,520.0Z"/><path d="M551.0,520.0 L530.6,552.8 L510.1,582.9 L493.2,611.8 L481.5,641.6 L473.9,674.2 L467.3,710.2 L457.5,748.7 L440.3,786.8 L413.3,820.9 L376.3,847.4 L331.2,863.6 L281.7,869.0 L231.7,865.0 L184.0,854.7 L140.0,841.7 L99.4,829.2 L60.6,818.9 L21.9,810.8 L-17.8,803.5 L-58.2,794.6 L-97.9,782.0 L-135.2,764.5 L-168.2,742.0 L-196.4,715.5 L-220.5,686.5 L-242.2,656.1 L-263.4,624.9 L-285.0,592.3 L-306.4,557.5 L-325.1,520.0 L-337.3,479.9 L-338.9,438.6 L-326.9,398.6 L-300.5,363.1 L-261.5,334.6 L-213.9,314.3 L-163.1,301.6 L-114.1,294.2 L-70.3,288.4 L-32.7,280.7 L-0.0,268.4 L30.8,251.1 L63.0,230.2 L99.1,208.8 L140.0,190.6 L184.8,178.9 L231.5,175.7 L277.6,181.2 L321.5,194.0 L362.3,212.0 L400.5,233.2 L436.9,256.2 L471.9,280.9 L505.1,307.8 L534.6,337.7 L557.7,371.2 L571.6,407.8 L574.6,446.1 L567.0,484.1 L551.0,520.0Z"/><path d="M597.0,520.0 L568.1,556.0 L539.2,587.9 L515.0,617.5 L497.6,647.4 L486.2,679.9 L477.4,716.1 L466.6,755.2 L449.2,794.7 L422.4,831.0 L385.7,860.4 L340.7,880.6 L290.6,890.9 L239.0,892.5 L188.4,888.1 L140.0,880.5 L93.7,872.2 L48.6,863.9 L3.9,855.2 L-40.5,844.3 L-83.3,829.4 L-122.7,809.2 L-156.8,783.7 L-184.8,753.9 L-207.3,721.8 L-226.5,689.3 L-245.6,657.3 L-267.2,625.9 L-292.6,593.6 L-320.6,558.7 L-347.6,520.0 L-368.3,477.3 L-377.4,432.0 L-370.9,387.2 L-347.3,346.4 L-308.5,312.8 L-258.9,288.2 L-204.1,272.1 L-149.9,262.5 L-99.9,255.8 L-55.8,248.6 L-16.6,238.5 L20.1,224.8 L57.3,208.7 L97.0,192.9 L140.0,180.3 L185.6,173.3 L232.2,173.0 L278.4,179.1 L323.6,190.1 L367.9,204.2 L412.2,220.3 L457.1,238.2 L502.4,258.9 L546.2,283.9 L585.0,314.5 L614.5,351.0 L631.1,392.3 L632.9,436.2 L620.4,479.6 L597.0,520.0Z"/></g></svg>
+  <div class="portrait"><img src="photo.jpg" alt="Portrait of Dr. Thadickal V. Joydas" onerror="this.parentNode.innerHTML='<span>TVJ</span>'"></div>
+  <div class="top">
+    <p class="name">Dr. Thadickal V. Joydas</p>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  </div>
+  <p class="tag">Marine Environmental Scientist<br>National Center for Wildlife, Riyadh</p>
+  <nav id="site-nav" aria-label="Pages">
+    <ul>
+<li><a href="#home" data-page="home">Home</a></li>
+<li><a href="#about" data-page="about">About Me</a></li>
+<li><a href="#awards" data-page="awards">Awards</a></li>
+<li><a href="#appointments" data-page="appointments">Appointments</a></li>
+<li><a href="#academic" data-page="academic">Academic Records</a></li>
+<li><a href="#research" data-page="research">Research Interests</a></li>
+<li><a href="#conferences" data-page="conferences">Conference Participation</a></li>
+<li><a href="#publications" data-page="publications">Publications</a></li>
+<li><a href="#cruises" data-page="cruises">Cruise Participation</a></li>
+<li><a href="#links" data-page="links">Links</a></li>
+    </ul>
+  </nav>
+  <p class="quick"><a href="https://scholar.google.com/citations?user=_a9_d8MAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> &middot; <a href="https://orcid.org/0000-0002-6725-4094" target="_blank" rel="noopener">ORCID</a> &middot; <a href="https://www.linkedin.com/in/thadickal-joydas-00649836/" target="_blank" rel="noopener">LinkedIn</a></p>
+</header>
+<main id="main">
+
+<section id="home" class="page" aria-labelledby="h-home">
+  <div class="intro">
+    <h1 id="h-home">Thadickal V. Joydas</h1>
+    <p class="role">Marine environmental scientist and benthic ecologist, working on the seas of Saudi Arabia: the Red Sea and the Arabian Gulf.</p>
+  </div>
+  <div class="posts">
+    <div class="post">
+      <h2>Now</h2>
+      <p><strong>Environmental Specialist</strong><br>National Center for Wildlife (NCW), Ministry of Environment, Water and Agriculture (MEWA), Riyadh, Saudi Arabia &mdash; since April 2026</p>
+    </div>
+    <div class="post">
+      <h2>Before</h2>
+      <p><strong>Research Scientist I (Professor) and Leader of the Marine Group and the EIA Group</strong><br>Center for Environment and Marine Studies, Research Institute, King Fahd University of Petroleum and Minerals (KFUPM), Dhahran &mdash; 2002 to 2026</p>
+    </div>
+  </div>
+  <h2>Profile</h2>
+  <p>Marine environmental scientist with 24 years of experience in the King Fahd University of Petroleum and Minerals (KFUPM) and ongoing work in the Arabian Gulf and Red Sea, specializing in marine ecology, environmental assessment, biodiversity, and sustainability. Contributed to more than 200 environmental projects, including benthic, deep-sea, and coral reef studies. Formerly led the Marine and EIA Groups at KFUPM. Research interests include benthic ecology, eDNA, epigenetics, and ecosystem monitoring.</p>
+  <p>Currently serving at the National Center for Wildlife (NCW), Ministry of Environment, Water and Agriculture (MEWA), Riyadh, supporting marine conservation initiatives in Saudi Arabia.</p>
+  <dl class="facts">
+    <div><dt>24 years</dt><dd>of marine research at KFUPM</dd></div>
+    <div><dt>200+</dt><dd>environmental projects</dd></div>
+    <div><dt>70+</dt><dd><a href="#publications">journal papers and book chapters</a></dd></div>
+    <div><dt>168</dt><dd>peer reviews for international journals</dd></div>
+  </dl>
+  <h2>Contact</h2>
+  <p><a href="mailto:t.joydas@ncw.gov.sa">t.joydas@ncw.gov.sa</a><br><a href="mailto:joydastv@gmail.com">joydastv@gmail.com</a></p>
+  <p>National Center for Wildlife, P.O. Box 4508, Riyadh 12411, Saudi Arabia</p>
+  <p><a class="button" href="cv.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></p>
+</section>
+<section id="about" class="page" aria-labelledby="h-about">
+<h1 id="h-about">About Me</h1>
+
+<p>I was born on <mark class="todo">[29 May 1972]</mark> in <mark class="todo">[village or town]</mark>, <mark class="todo">[district]</mark>, <mark class="todo">[state]</mark>, India. <mark class="todo">[Delete the date if you prefer not to show your full date of birth online.]</mark></p>
+<h2>My parents</h2>
+<p>My father, <mark class="todo">[father's name]</mark>, <mark class="todo">[was/is a … — one line about him]</mark>. My mother, <mark class="todo">[mother's name]</mark>, <mark class="todo">[was/is a … — one line about her]</mark>. <mark class="todo">[One or two sentences on what they taught you, or how they encouraged your studies.]</mark></p>
+<h2>Growing up and education</h2>
+<p><mark class="todo">[One line about your schooling — school name and place.]</mark> I earned my B.Sc. in Zoology from Mahatma Gandhi University, Kerala, in 1992, and my M.Sc. in Marine Biology from Cochin University of Science and Technology (CUSAT) in 1995.</p>
+<p>I stayed on at CUSAT as a Research Fellow and completed my Ph.D. in Marine Biology in 2002 under Prof. R. Damodaran, studying the macrobenthos of the shelf waters of the west coast of India. <mark class="todo">[Optional: a line about your first research cruises on FORV Sagar Sampada in the Arabian Sea.]</mark></p>
+<h2>Moving to Saudi Arabia</h2>
+<p>In September 2002 I moved to Saudi Arabia to join the Research Institute of King Fahd University of Petroleum and Minerals (KFUPM) as a Benthic Ecologist, studying the long-term effects of the 1991 Gulf War oil spill. I stayed at KFUPM for more than two decades, rising to Research Scientist I (Professor), and joined the National Center for Wildlife in Riyadh in April 2026.</p>
+<h2>My family</h2>
+<p>I am married to <mark class="todo">[spouse's name]</mark>, <mark class="todo">[one line about her]</mark>. We have <mark class="todo">[number]</mark> <mark class="todo">[children]</mark>: <mark class="todo">[names, with a line about each — studies or work]</mark>. <mark class="todo">[Where the family is based.]</mark></p>
+<h2>Outside work</h2>
+<p><mark class="todo">[Hobbies and interests — for example reading, travel, photography, music.]</mark></p>
+</section>
+<section id="awards" class="page" aria-labelledby="h-awards">
+<h1 id="h-awards">Awards</h1>
+
+<div class="table-wrap"><table><thead><tr><th>Year</th><th>Award</th><th>Awarded by</th></tr></thead><tbody><tr><td>2024</td><td><strong>NEOM Social Responsibility Award 2024</strong> — 1st place, Individual track, Environmental sector (14 August 2024)</td><td>NEOM</td></tr><tr><td>2024</td><td><strong>Excellence in Applied Research Team Award</strong> (Best Project Team Award), academic year 2023/2024 (20 May 2024)</td><td>KFUPM</td></tr><tr><td>2022</td><td><strong>Excellence in Applied Research Management Award</strong> (Best Project Manager Award), academic year 2020/2021 (30 May 2022)</td><td>KFUPM</td></tr><tr><td>2022</td><td><strong>KNOWTECH Award-22</strong> for research contribution (1 April 2022)</td><td>Saudi East KNOWTECH (Knowledge &amp; Technology), Risala, Jubail</td></tr><tr><td>2019</td><td><strong>Prof. C.V. Kurian Memorial Award 2019</strong> for contribution to benthic science</td><td>Organizing Committee, International Conference on Benthos, CUSAT, Kochi, India (6–8 March 2019)</td></tr><tr><td>2017</td><td><strong>Top Reviewers Award</strong> for KFUPM (Decision Sciences), September 2017</td><td>Web of Science (Publons)</td></tr><tr><td>2014–2018</td><td><strong>Outstanding Reviewer Awards</strong> — Estuarine, Coastal and Shelf Science (2018), Ecological Indicators (2017), Marine Pollution Bulletin (2016), Continental Shelf Research (2015), Deep-Sea Research Part I (2014)</td><td>Elsevier</td></tr><tr><td>2014–15</td><td><strong>Excellence in Research Award</strong> (Best Researcher Award), 2014–2015</td><td>Research Institute, KFUPM</td></tr><tr><td>2006–2022</td><td><strong>Outstanding Applied Research Team Award</strong> — 2006–07, 2007–08, 2008–09, 2011–12, 2014–15, 2018–19, 2020–21 and 2021–22</td><td>KFUPM</td></tr></tbody></table></div>
+</section>
+<section id="appointments" class="page" aria-labelledby="h-appointments">
+<h1 id="h-appointments">Appointments</h1>
+
+<h2>Positions held</h2>
+<div class="table-wrap"><table><thead><tr><th>Period</th><th>Position</th><th>Organization</th></tr></thead><tbody><tr><td>April 2026 – present</td><td><strong>Environmental Specialist</strong></td><td>National Center for Wildlife (NCW), Ministry of Environment, Water and Agriculture, Riyadh, Saudi Arabia</td></tr><tr><td>January 2022 – January 2026</td><td><strong>Research Scientist I / Professor</strong></td><td>Center for Environment and Marine Studies (CEMS), Research Institute, KFUPM, Dhahran</td></tr><tr><td>September 2015 – December 2021</td><td><strong>Research Scientist II / Associate Professor</strong></td><td>CEMS (formerly Center for Environment and Water), KFUPM</td></tr><tr><td>November 2005 – August 2015</td><td><strong>Research Scientist III / Assistant Professor</strong></td><td>Center for Environment and Water, KFUPM</td></tr><tr><td>September 2002 – April 2004</td><td><strong>Benthic Ecologist</strong> — leader of the benthic study group, UNCC-funded project "Oceanographic Survey in Support of the Marine and Coastal Damage Assessment (OSDA)" on the long-term impact of the 1991 Gulf War oil spill</td><td>Center for Environment and Water, KFUPM</td></tr><tr><td>May 1995 – September 2002</td><td><strong>Research Fellow</strong> — project "Estimation of Benthic Productivity in the EEZ of India" and other macro- and meiobenthic studies</td><td>Department of Marine Biology, Cochin University of Science and Technology, India</td></tr></tbody></table></div>
+<p>At NCW I conduct marine ecological and biodiversity studies in the Red Sea and the Arabian Gulf, and contribute to conservation, ecological monitoring, restoration, and the development of scientific protocols and environmental guidelines for Saudi Arabia's marine ecosystems.</p>
+<h2>Leadership roles at KFUPM</h2>
+<ul>
+<li>Leader, <strong>Marine Group</strong> (23 researchers)</li>
+<li>Leader, <strong>Environmental Impact Assessment (EIA) Group</strong> — guiding and mentoring project managers</li>
+<li>Leader, <strong>Benthic Study Group</strong> — QA/QC of laboratory analyses and reports</li>
+<li>Leader, <strong>Marine KPI</strong></li>
+<li>Member, <strong>Advisory Board to the Director</strong></li>
+<li>Chairman, <strong>Proposal and Innovation Committee</strong> (from 2023)</li>
+<li>Chairman, <strong>Scientific Committee</strong> (2019–2023)</li>
+<li>Project Manager of client-funded projects; supervisor of post-doctoral fellows and junior scientists</li>
+<li>Member, Project Evaluation Committee, Project Budget Committee and Promotion Committee of the Research Institute</li>
+<li>Coordinator of the B.S. course CE 403 <em>Characterization of Marine Environment</em> (CX program "Resilient Marine Infrastructures") and of summer school programs on EIA</li>
+</ul>
+<h2>Reviewer and examiner appointments</h2>
+<ul>
+<li><strong>Journal reviewer</strong> — 168 peer-review records in Web of Science, for journals including Science of the Total Environment, Global Ecology and Conservation, Aquatic Ecology, Frontiers in Marine Science, Frontiers in Environmental Science, Ecological Indicators, Hydrobiologia, Deep-Sea Research Part I, Marine Pollution Bulletin, Continental Shelf Research, Ocean and Coastal Management, Journal of Sea Research, Journal of Earth System Science, Estuaries and Coasts, Marine Ecology, Environmental Monitoring and Assessment, Watershed Ecology and the Environment, Gondwana Research, Biodiversity and Conservation, Regional Studies in Marine Science, Helgoland Marine Research, Journal of the Marine Biological Association of the United Kingdom and Indian Journal of Geo-Marine Sciences</li>
+<li><strong>Research proposal reviewer</strong> — North Pacific Research Board</li>
+<li><strong>Conference abstract reviewer</strong> — 3rd Euro-Mediterranean Conference for Environmental Integration (2021); 4th International Marine Conservation Congress, Canada (2016); Petro Environment 2016, Saudi Arabia</li>
+<li><strong>Ph.D. thesis examiner</strong> — eight theses for Annamalai, Bharathiar, Mangalore, Madras, Thiruvalluvar and Periyar universities, India</li>
+</ul>
+<h2>Session chair</h2>
+<ul>
+<li>Chairman, Session 3: Ecosystem-based Management of Marine Resources — GiKS 2025, KFUPM, Dhahran, 29–30 January 2025</li>
+<li>Chairman, Session 1: Strategies for Achieving Sustainable Development Goals in GCC — GiKS 2024, KFUPM, Dhahran, 30–31 January 2024</li>
+<li>Co-chairman, Session 4: Marine Pollution — Petro Environment 2016, Dammam, 22–24 February 2016</li>
+<li>Chairman, Session on Protection of the Marine Environment and Wastewater Treatment — 20th Joint GCC–Japan Environment Symposium, Abu Dhabi, 22–24 November 2011</li>
+</ul>
+<h2>Professional memberships</h2>
+<ul>
+<li>Affiliate Member, Institute of Environmental Management and Assessment (IEMA)</li>
+<li>Environmental Technology and Management Association (ETMA)</li>
+<li>Society for Conservation Biology (SCB)</li>
+<li>Mideast Coral Reef Society</li>
+</ul>
+</section>
+<section id="academic" class="page" aria-labelledby="h-academic">
+<h1 id="h-academic">Academic Records</h1>
+
+<h2>Ph.D. in Marine Biology — 2002</h2>
+<p>Cochin University of Science and Technology (CUSAT), Kochi, Kerala, India</p>
+<p><strong>Thesis:</strong> Macrobenthos of the shelf waters of the west coast of India</p>
+<p><strong>Supervisor:</strong> Prof. R. Damodaran, Department of Marine Biology, Microbiology and Biochemistry</p>
+<h2>M.Sc. in Marine Biology — 1995</h2>
+<p>Cochin University of Science and Technology (CUSAT), Kochi, Kerala, India</p>
+<p><strong>Subjects:</strong> Marine Ecology, Planktonology, Marine Pollution, Fish and Fisheries, Aquaculture, Microbiology, Biochemistry, and Physical, Chemical and Geological Oceanography</p>
+<h2>B.Sc. in Zoology — 1992</h2>
+<p>Mahatma Gandhi University, Kerala, India</p>
+<p><strong>Subjects:</strong> Zoology (main); Botany and Biochemistry (subsidiary)</p>
+<h2>Professional certification</h2>
+<p>ISO 14001:2015 In-depth — Environmental Auditing, Bureau Veritas Digital Academy, France <mark class="todo">[year]</mark></p>
+</section>
+<section id="research" class="page" aria-labelledby="h-research">
+<h1 id="h-research">Research Interests</h1>
+
+<p>My research centres on the marine ecology of the Arabian Gulf and the Red Sea, and on how seafloor (benthic) communities respond to stress and recover.</p>
+<h2>Research areas</h2>
+<ul>
+<li><strong>Marine ecology of the Arabian Gulf and the Red Sea</strong> — benthos, plankton, fish larvae, mangroves and marine mammals of Saudi waters</li>
+<li><strong>Benthic ecology</strong> — stress on benthic communities, indicator organisms and recovery, for example after the 1991 Gulf War oil spill and seasonal shrimp trawling; functional traits of benthic fauna</li>
+<li><strong>Environmental assessment</strong> — environmental impact assessments, baseline surveys, and ecological status assessment with benthic indices such as AMBI and M-AMBI</li>
+<li><strong>Estuarine, coastal and deep-sea ecology</strong> — from the Cochin backwaters and the Indian continental shelf to the deep waters of the Red Sea and the Gulf of Aqaba</li>
+<li><strong>Coral reef ecology</strong> — deep-water corals of the northern Red Sea; reef condition and the decline of <em>Acropora</em> in the Arabian Gulf</li>
+<li><strong>Seagrass ecology</strong> — seagrass and mangrove–seagrass habitats and their fauna</li>
+<li><strong>Environmental DNA (eDNA)</strong> — metabarcoding for biodiversity assessment and monitoring</li>
+<li><strong>Sabkha studies</strong> — the coastal and inland salt flats of NEOM: geology, microbes and biodiversity</li>
+<li><strong>Epigenetic studies</strong> — epigenetic activity of compounds from mangroves such as <em>Avicennia marina</em></li>
+</ul>
+<h2>Key contributions</h2>
+<ul>
+<li>Member of the team that discovered deep-water coral frameworks in the northern Red Sea waters of Saudi Arabia (Qurban et al., 2020, <em>Scientific Reports</em>)</li>
+<li>Described the species diversity of deep-sea benthic communities of the Red Sea</li>
+<li>Assessed the long-term impacts of the 1991 Gulf War oil spill on benthic communities in the Arabian Gulf</li>
+<li>Convened two international workshops: <em>Vistas of Biodiversity in the Arabian Gulf</em> (2020) and <em>Applications of Environmental DNA (eDNA) in Marine Biodiversity Assessments</em> (2022)</li>
+<li>Since 2020, led 18 research projects as Project Manager (over SAR 50 million) and served as task leader on projects worth SAR 250 million; contributed to more than 150 proposals</li>
+<li>Supervised three post-doctoral fellows, working on eDNA-based biodiversity assessment, functional diversity of macrobenthos, and climate-change impacts on corals in the Arabian Gulf</li>
+</ul>
+<h2>Selected projects managed (2020–2026)</h2>
+<div class="table-wrap"><table><thead><tr><th>Years</th><th>Project</th></tr></thead><tbody><tr><td>2024–2026</td><td>Unveiling Red Sea <em>Acropora</em> coral diversity and endemism for Saudi Arabia reef restoration and conservation (with KAUST)</td></tr><tr><td>2025</td><td>Environmental impact assessment for LTA-139 / BI-12-24000 in the Zuluf Oil Field</td></tr><tr><td>2025</td><td>Environmental impact assessment for LTA-132 / BI-12-24000 in the Marjan Oil Field</td></tr><tr><td>2023</td><td>Environmental and Social Impact Assessment of <em>THE RIG.</em> project</td></tr><tr><td>2022–2024</td><td>Assessment and characterization of coastal and inland sabkhas in NEOM</td></tr><tr><td>2022</td><td>Saudi Aramco/KFUPM Sustaining Research Project — Marine Environmental Studies, Phase VII (leader of the eDNA study work package)</td></tr><tr><td>2021–2023</td><td>Consultancy services to NEOM for fast-track environmental technical services</td></tr><tr><td>2021–2022</td><td>Phase 2: modelling studies for site suitability, <em>THE RIG.</em> (OPDC/PIF) project, Arabian Gulf</td></tr><tr><td>2021</td><td>Phase 1: site suitability assessment, <em>THE RIG.</em> (OPDC/PIF) project, Arabian Gulf</td></tr><tr><td>2020–2022</td><td>Development of regional baseline standards and surveys for the NEOM environment (RFP-100775)</td></tr></tbody></table></div>
+</section>
+<section id="conferences" class="page" aria-labelledby="h-conferences">
+<h1 id="h-conferences">Conference Participation</h1>
+
+<p>From 2001 to 2025 I took part in 31 conferences, symposia and workshops across the Middle East, Asia, Europe and the Americas — as author, invited speaker, workshop convener and session chair. Full citations of the papers are on the Publications page.</p>
+<div class="table-wrap"><table><thead><tr><th>Year</th><th>Conference</th><th>Place and dates</th><th>Role</th></tr></thead><tbody><tr><td>2025</td><td>Living Data 2025</td><td>Bogotá, Colombia, 23–24 October</td><td>2 papers (co-author)</td></tr><tr><td>2025</td><td>The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS 2025)</td><td>KFUPM, Dhahran, Saudi Arabia, 29–30 January</td><td><strong>Session chair</strong></td></tr><tr><td>2024</td><td>17th International Coastal Symposium (ICS 2024)</td><td>Doha, Qatar, 22–26 September</td><td>Paper (co-author)</td></tr><tr><td>2024</td><td>ECSA 60: Implementing Science-Based Solutions and Strategies for Coastal Resilience</td><td>Hangzhou, China, 2–5 September</td><td>Abstract (co-author)</td></tr><tr><td>2024</td><td>7th International Congress on Water, Waste and Energy Management (WWEM-24)</td><td>Lisbon, Portugal, 24–26 July</td><td>Paper (co-author)</td></tr><tr><td>2024</td><td>IV International Young Researchers Conference on Invasive Species</td><td><mark class="todo">[place]</mark>, 15–16 July</td><td>Paper (co-author)</td></tr><tr><td>2024</td><td>European Congress on Biotechnology (ECB 2024)</td><td>Rotterdam, Netherlands, 30 June – 3 July</td><td>Paper (co-author)</td></tr><tr><td>2024</td><td>EGU General Assembly 2024</td><td>Vienna, Austria, 14–19 April</td><td>Paper (co-author)</td></tr><tr><td>2024</td><td>Scientific Meeting on the Sedimentology of Plastics, The Royal Society</td><td>United Kingdom, 18–19 March</td><td>Poster (co-author)</td></tr><tr><td>2024</td><td>The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS 2024)</td><td>KFUPM, Dhahran, Saudi Arabia, 30–31 January</td><td><strong>Session chair</strong>; 9 posters (co-author)</td></tr><tr><td>2023</td><td>International Conference on the Marine Environment of the Red Sea (ICMERS 2023)</td><td>KAUST, Thuwal, Saudi Arabia, 13–15 November</td><td>Paper (co-author)</td></tr><tr><td>2023</td><td>4th International Sustainability Conference (ISC 2023)</td><td>Qatar University, Doha, Qatar, 30–31 October</td><td>Paper (co-author)</td></tr><tr><td>2022</td><td>Online workshop: Application of Environmental DNA (eDNA) in Marine Biodiversity Assessments</td><td>CEMS, KFUPM, Dhahran, Saudi Arabia, 24–25 October</td><td><strong>Convener</strong>; paper (first author)</td></tr><tr><td>2020</td><td>Online workshop: Vistas of Biodiversity in the Arabian Gulf</td><td>Center for Environment and Water, KFUPM, Dhahran, Saudi Arabia, 16–17 November</td><td><strong>Convener</strong>; paper (sole author)</td></tr><tr><td>2019</td><td>International Conference on Benthos (ICB 2019)</td><td>CUSAT, Kochi, India, 6–8 March</td><td><strong>Invited talk</strong>; received the Prof. C.V. Kurian Memorial Award</td></tr><tr><td>2019</td><td>Petro Environment 2019: 9th Symposium on Environmental Progress in the Petroleum and Petrochemical Industry</td><td>Al-Khobar, Saudi Arabia, 19–21 February</td><td>Paper (first author)</td></tr><tr><td>2017</td><td>National Seminar on Marine Ecosystem Health (MEH-2017)</td><td>CUSAT, Kochi, India, 16–17 March</td><td>Paper (co-author)</td></tr><tr><td>2016</td><td>International Conference on the Marine Environment of the Red Sea (ICMERS-2)</td><td>KAUST, Thuwal, Saudi Arabia, 14–16 November</td><td>Paper (first author)</td></tr><tr><td>2016</td><td>4th International Marine Conservation Congress (IMCC4)</td><td>St. John's, Newfoundland and Labrador, Canada, 31 July – 5 August</td><td>3 papers (1 as first author); abstract reviewer</td></tr><tr><td>2016</td><td>Petro Environment 2016: 8th Symposium and Exhibition on Environmental Progress in the Petroleum and Petrochemical Industry</td><td>Dammam, Saudi Arabia, 22–24 February</td><td>3 papers (1 as first author); <strong>session co-chair</strong>; abstract reviewer</td></tr><tr><td>2015</td><td>18th International Symposium on Pollutant Responses in Marine Organisms (PRIMO18)</td><td>Trondheim, Norway, 24–27 May</td><td>2 papers (1 as first author)</td></tr><tr><td>2015</td><td>2nd International Conference on Fisheries, Aquaculture and Environment in the Indian Ocean</td><td>Muscat, Oman, 24–26 February</td><td>Paper (co-author)</td></tr><tr><td>2014</td><td>International Conference on the Marine Environment of the Red Sea (ICMERS-2014)</td><td>King Abdulaziz University, Jeddah, Saudi Arabia, 10–12 November</td><td>4 papers (1 as first author)</td></tr><tr><td>2014</td><td>Petro Environment 2014: 7th Symposium and Exhibition on Environmental Progress in the Petroleum and Petrochemical Industry</td><td>Al-Khobar, Saudi Arabia, 24–26 February</td><td>Paper (first author)</td></tr><tr><td>2012</td><td>Arwadex 2012: 10th Water Desalination Conference in the Arab Countries</td><td>Riyadh, Saudi Arabia, 8–11 April</td><td>Paper (co-author)</td></tr><tr><td>2011</td><td>20th Joint GCC–Japan Environment Symposium: Challenges for a Sustainable Environment in the Oil and Gas Industry</td><td>Abu Dhabi, UAE, 22–24 November</td><td>Paper (co-author); <strong>session chair</strong></td></tr><tr><td>2011</td><td>Gulf II: International Conference on the State of the Gulf Ecosystem</td><td>Kuwait City, Kuwait, 7–9 February</td><td>Paper (first author)</td></tr><tr><td>2010</td><td>Earth Day Seminars</td><td>Royal Commission, Jubail, Saudi Arabia, 5 June</td><td>Paper (co-author)</td></tr><tr><td>2010</td><td>Enviro Arabia 2010</td><td>Bahrain, 18–21 April</td><td>Paper (co-author)</td></tr><tr><td>2010</td><td>Indian Ocean Marine Living Resources conference</td><td>Centre for Marine Living Resources and Ecology, Kochi, India</td><td>2 papers (1 as first author)</td></tr><tr><td>2001</td><td>IAPSO/IABO Ocean Odyssey Conference</td><td>Mar del Plata, Argentina, 21–28 October</td><td>Paper (first author)</td></tr></tbody></table></div>
+</section>
+<section id="publications" class="page" aria-labelledby="h-publications">
+<h1 id="h-publications">Publications</h1>
+<label class="search"><span>Search publications</span><input type="search" id="pubsearch" placeholder="Author, title, journal or year" autocomplete="off"></label><p id="pubcount" class="muted" aria-live="polite"></p>
+<p>73 papers in refereed journals and books, and 49 papers and posters at conferences. Names in bold are mine; entries marked accepted or in press are not yet in their final form.</p>
+<h2>Journal papers and book chapters</h2>
+<details open><summary>2026</summary><ol class="pubs">
+<li value="73">Dixit, S., Subbusamy, G., Gopalan, J., Jayachandran, P.R., Gopi, J., Manikandan, K.P., <strong>Joydas, T.V.</strong>, 2026. Biodiversity of marine polyclad flatworms (Platyhelminthes: Polycladida) in the Arabian Gulf: occurrence of Mediterranean and Indo‑Pacific species from the Saudi Arabian coast. Marine Biodiversity, 56, 105, <a href="https://doi.org/10.1007/s12526-026-01714-5" target="_blank" rel="noopener">https://doi.org/10.1007/s12526-026-01714-5</a></li>
+<li value="72">Ediriweera, M.K., Sandamalika, W.M.G., Gopi, J., Jayachandran, P.R., Manikandan, K.P., <strong>Joydas, T.V.</strong>, 2026. The first report on the DNA methyltransferase and histone deacetylase inhibitory effects of the mangrove plant Avicennia marina. Accepted in Kuwait Journal of Science.</li>
+<li value="71">Dixit, S., Lindo, R.T., Maneja, R.H., Flandez, A.V.B., Gopalan, J., Duraisamy, T., Sambath, G., Asiri, Y.Y., Al-Jedani, M.S., Krishnakumar, P., Manikandan, K.P., <strong>Joydas, T.V.</strong>, Qasem, A.M., Lozano-Cortes, D., 2026. Decline of Acropora spp. in the Saudi Waters of the Arabian Gulf: Insights from Thirteen Years of Reef Surveys. Ocean Science Journal, 61:40, <a href="https://doi.org/10.1007/s12601-026-00294-6" target="_blank" rel="noopener">https://doi.org/10.1007/s12601-026-00294-6</a></li>
+<li value="70">Jayachandran, P.R., Velásquez, P. M.M., Kokesh, B.S., Jima, M., Uba, K.I.N., Lodeiros, C., Vishnudattan, N. K., Mello, L.C., Metri, R., Guilherme, P.D.B., Muniz, P., Pedelacq, M.E., Brugnoli, E., Hershey, N.R., Maeda‑Martinez, A.N., Vallejo Jr., B.M., Zapata‑Vivenes, E., Cabiguin, M.M., Hoffman, E.A., Manokaran, S., Yap, C.K., Gopi, J., Dixit, S., Panicz, R., Joseph, P., Manikandan, K.P., <strong>Joydas, T.V.</strong>, Nandan, S.B., Zhang, Z., 2026. Global Invasion Dynamics of the Charru Mussel <em>Mytella strigata</em> (Hanley, 1843): Mechanisms, Impacts, Knowledge Gaps, and Biosecurity Implications. Accepted in Hydrobiologia.</li>
+<li value="69">Ediriweera, M.K., Sandamalika, W.M.G., Gopi, J., Jayachandran, P.R., <strong>Joydas, T.V.</strong>, 2026. Harnessing mangroves for epigenetic therapies. Natural Product Research, <a href="https://doi.org/10.1080/14786419.2026.264992" target="_blank" rel="noopener">https://doi.org/10.1080/14786419.2026.264992</a>.</li>
+<li value="68">Jayachandran, P.R., Jima, M., Manokaran, S., Gopi, J., Manikandan, K.P., <strong>Joydas, T.V.</strong>, 2026. Emerging Threats in a Warming Ocean: Climate-Driven Spread of Marine Invasive Species and Regional Biosecurity Gaps. Earth Systems, Resources, and Sustainability, 1(2), 143–165. <a href="https://doi.org/10.53941/esrs.2026.100010" target="_blank" rel="noopener">https://doi.org/10.53941/esrs.2026.100010</a></li>
+<li value="67">Gopi, J., <strong>Joydas, T.V.</strong>, Jayachandran, P.R., Manokaran, S., Mohandas, S.P., Raju, S.C., Hussain, S.A., Abouelresh, M.O., Dixit, S., Rafeeq, M., Asharaf, M., Manikandan, K.P., Hala, S., Pulido, B., 2026. eDNA metabarcoding reveals halophilic and halotolerant bacterial assemblages in the salt flats of the northern Red Sea coast. Ecological Genetics and Genomics, 38, 100448. <a href="https://doi.org/10.1016/j.egg.2026.100448" target="_blank" rel="noopener">https://doi.org/10.1016/j.egg.2026.100448</a></li>
+<li value="66">Ediriweera, M.K., Sandamalika, W.M.G., Gopi, J., Manokaran, S., <strong>Joydas, T.V.</strong>, Sethi, Devaki, Chandran, T., 2026. Histone deacetylase 6 (HDAC 6) inhibition by mangrove-derived fat and fatty acids. Natural Product Research (Taylor and Francis), in press. <a href="https://doi.org/10.1080/14786419.2026.2613758" target="_blank" rel="noopener">https://doi.org/10.1080/14786419.2026.2613758</a></li>
+<li value="65">Mushtaq, F., Krishna, A.P., Manikandan, K.P., <strong>Joydas T.V.</strong>, 2026. Hazards and Extreme Climate Events in the Arabian Peninsula: Patterns, Drivers and Resilience Pathways. In: Climate Change in the Arabian Peninsula: Challenges and Pathways to Solutions, Mushtaq, Alhems &amp; Farooq (Eds), p 95-127.</li>
+<li value="64">Saleem, A., Chaitanya, A.V., Lateef, S., Alber, J., Shafeeque, M., Manikandan, K., <strong>Joydas, T.V.</strong>, Asharaf, M., Alhems, L.M., Qasem, A.M., Langodan, S., Lozano-Cortes, D., 2026. Sediment transport modeling of trenching activities: a case study for the Safaniya coastal waters in the Arabian Gulf. Ocean Dynamics 76, 1. <a href="https://doi.org/10.1007/s10236-025-01754-8" target="_blank" rel="noopener">https://doi.org/10.1007/s10236-025-01754-8</a></li>
+<li value="63">Jima, M., Nandan, S.B., Harikrishnan, M., <strong>Joydas, T.V.</strong>, Jayachandran, P.R., 2026. Trait-based analysis of meiobenthic foraminifera in a glacier-influenced fjord: Krossfjord, Svalbard. Estuarine, Coastal and Shelf Science 329, 109654. <a href="https://doi.org/10.1016/j.ecss.2025.109654" target="_blank" rel="noopener">https://doi.org/10.1016/j.ecss.2025.109654</a></li>
+<li value="62">Pulikkodan, A.K., Qashqari, M., Kannaiyan, N., AlAqad, K.M., Meleppura, R., Gopalan, J.V., Premlal, P., Manikandan, K.P., Maneja, R.H., Nazal, M.K., Qasem, A., Balkhi, H., <strong>Joydas, T.V.</strong>, Rabaoui, L.J., Alhems, L.M., Lozano-Cortes, D., 2026. Microplastics in Saudi Arabia: Environmental occurrence, research gaps, and challenges in extreme conditions. Journal of Hazardous Materials: Plastics 2, 100018. <a href="https://doi.org/10.1016/j.hazmp.2025.100018" target="_blank" rel="noopener">https://doi.org/10.1016/j.hazmp.2025.100018</a></li>
+<li value="60">Manokaran, S., <strong>Joydas, T.V.</strong>, Jayachandran, P.R., Gopi, J., Reshi, O., Manikandan, K.P., Qurban, M.A., 2026. Ecosystem function: Trait diversity, bioturbation, and bio-irrigation potentials of macrobenthic invertebrate communities in the Red Sea. Continental Shelf Research. 296, 105593. <a href="https://doi.org/10.1016/j.csr.2025.105593" target="_blank" rel="noopener">https://doi.org/10.1016/j.csr.2025.105593</a></li>
+</ol></details>
+<details open><summary>2025</summary><ol class="pubs">
+<li value="61">Mohamed Asharaf T.T., Aboobacker V.M., Abdulla C.P., <strong>Joydas T.V.</strong>, Manikandan K.P., Rafeeq, M., Al-Suwailem, A., Vethamony, P., 2025. Perspectives of seasonal hydrography and water masses in Saudi waters of the Arabian Gulf. Oceanologia, 67(4), 67407. <a href="https://doi.org/10.5697/KPCV6249" target="_blank" rel="noopener">https://doi.org/10.5697/KPCV6249</a></li>
+<li value="59">Gopi, J., <strong>Joydas, T.V.</strong>, Manokaran, S., Abouelresh, M.O., Jayachandran, P.R., Dixit, S., Rafeeq, M., Al-Musabeh, A.H., Nazal, M.K., Manikandan, K.P., Hala, S.M., Pulido, B., 2025. Profiling the microeukaryote diversity in arid sabkha soils in NEOM, Saudi Arabia, using 18S rRNA-based eDNA metabarcoding. Ecological Frontiers. <a href="https://doi.org/10.1016/j.ecofro.2025.07.013" target="_blank" rel="noopener">https://doi.org/10.1016/j.ecofro.2025.07.013</a></li>
+<li value="58">Jayachandran, P.R., <strong>Joydas, T.V.</strong>, Manokaran, S., Gopi, J., Dixit, S., Jima, M., Manikandan, K.P., Thattathazhath, M.A., Panickan, P., Qurban, M.A., Qasem, A.M., Alghamdi, H., Lozano-Cortés, D., 2025. Ecological filtering and functional trait patterns in polychaete communities in the Saudi waters of the Arabian Gulf. Marine Environmental Research, <a href="https://doi.org/10.1016/j.marenvres.2025.107373" target="_blank" rel="noopener">https://doi.org/10.1016/j.marenvres.2025.107373</a></li>
+<li value="57">Meleppura, R., Maneja, R.H., Gopalan, J., Neelavannan, K., Abdurahiman K.P., Panickan, P., Thattathazhath, M.A., <strong>Joydas, T.V.</strong>, Manikandan, K.P., 2025. Length at maturity and biological traits of nine commercially important fishes from the Saudi coast, Arabian Gulf. The Egyptian Journal of Aquatic Research. <a href="https://doi.org/10.1016/j.ejar.2025.05.004" target="_blank" rel="noopener">https://doi.org/10.1016/j.ejar.2025.05.004</a></li>
+<li value="56">Neelvannan, K., Pulikkodan, A., Jinoy, G., Meleppura, R., Panickan, P., Rajaneesh, K., Akurathi, C., Dixit, S., Bawazeer, A., Reshi, O.R., Manikandan, K.P., <strong>Joydas, T.V.</strong>, Maneja, R.H., Albert, J., Alhems, L., 2025. Geospatial distribution and anthropogenic litter impact on coastal mangrove ecosystems from the Saudi Arabia coast of the Gulf. Nature Communications (in Press).</li>
+<li value="55">Aarif, K.M., Nefla, A., Rubeena, K.A., Xu, Y., Bouragaoui, Z., Nasser, M., Shifa, C.T., Athira, T.R., Jishnu, K., Anand, J., Manokaran, S., Moosa, P.P., Gopinath, A., Reshi, O.R., Rajaneesh, K.M., Byju, H., <strong>Joydas, T.V.</strong>, Manikandan, K.P., Naikoo, M.I., Sonne, C., Muzaffar, S.B., 2025. Assessing environmental change and population declines of large wading birds in southwestern India. Environmental Sustainability Indicators, 25, 100572.</li>
+</ol></details>
+<details><summary>2024</summary><ol class="pubs">
+<li value="54">Begum, M., Madhusoodhanan, R., <strong>Joydas, T.V.</strong>, Asharaf, M., Alnuwairah, M.A., Ramakrishnan, S., Manikandan, K.P., Al-Suwailem, A., 2024. Biodiversity of Mesozooplankton in the Oligotrophic Hypersaline Waters of the Western Arabian Gulf. Journal of Coastal Research, SI 113, 915-920. DOI: 10.2112/JCR-SI113-179.1.</li>
+<li value="53">Jayachandran, P.R., <strong>Joydas, T.V.</strong>, Borja, A., Manokaran, S., Franco, J., Garmendia, J.M., Gopi, J., Manikandan, K.P., Asharaf, M., Maneja, R.H., Qasem, A.M., Alghamdi, H., Lozano-Cortés D., Krishnakumar, P.K., Qurban, M.A., 2024. Unveiling the ecological status of the Arabian Gulf's Marine Ecosystem: Insights from Benthic Community Analysis. Marine Pollution Bulletin, 205, 116571.</li>
+<li value="52">Manokaran, S., Prasannakumar, C., Ansari, K.G.M.T., <strong>Joydas, T.V.</strong>, Manikandan, K.P., Aarif, K.M., Raja, S., Ramasamy, P., Sudhagar, T., 2024. Barcoding, structural, and genetic variation of morphologically adopted polychaetes (Annelida: Paronidae, Lumberineridae, Spionidae) using mitochondrial COI gene sequences from the Bay of Bengal shelf including Oxygen Minimum Zone. Regional Studies in Marine Science – Paper Accepted.</li>
+<li value="51">Sen, S., Abouelresh, M.O., Almusabeh, A., Al-Ismail, F.S., Pulido, B., <strong>Joydas, T.V.</strong>, 2024. Geomorphological Landscape Assessment in the Hismah Desert: A Possible Geopark in Link with NEOM Project. Geoheritage, 16:48. <a href="https://doi.org/10.1007/s12371-024-00956-8" target="_blank" rel="noopener">https://doi.org/10.1007/s12371-024-00956-8</a></li>
+<li value="50"><strong>Joydas, T.V.</strong>, Manokaran, S., Gopi, J., Jayachandran, P.R., Lin, Y-J., Heinle, M., Nazal, M.K., Manikandan, K.P., Qashqari, M., Mohandas, S.P., Hussain, S.A., Maneja, R.H., Qasem, A.M., Lozano-Cortes, D., Abuzaid, N.S., 2024. Advancing ecological assessment of the Arabian Gulf through eDNA metabarcoding: opportunities, prospects and challenges. Frontiers in Marine Science, 11:1276956, DOI 10.3389/fmars.2024.1276956.</li>
+<li value="49">Sen, S., Abouelresh, M.O., <strong>Joydas, T.V.</strong>, Almusabeh, A., Al-Ismail, F.S., Pulido, B., 2024. Inventory of the key geosites in NEOM, Saudi Arabia: from the perspective of geoesthetics, geoconservation, and geotourism. Geoheritage, 16:27, <a href="https://doi.org/10.1007/s12371-024-00932-2" target="_blank" rel="noopener">https://doi.org/10.1007/s12371-024-00932-2</a>.</li>
+<li value="48">Sarker, J.; Sarker, P.K.; Islam, A.; Rima, N.N.; <strong>Joydas, T.V.</strong>; Sultana, N.; Islam, M.; Hossain, Y.; Hossain, M.B., 2024. Biometry, Growth, and Recruitment Pattern of a Commercially Important Nereid polychaete, Namalycastis fauveli, from the East Coast of Bangladesh. Journal of Marine Science and Engineering, 12(2), 312. <a href="https://doi.org/10.3390/jmse12020312" target="_blank" rel="noopener">https://doi.org/10.3390/jmse12020312</a></li>
+<li value="47">Manikandan, K.P., Qurban, M.A., Gopalan, J., Lindo, R., <strong>Joydas, T.V.</strong>, Ashraf, T.T.M., 2024. Mapping the mangroves in the Arabian Gulf, Saudi Arabia. In: Oceanographic and Marine Environmental Studies around the Arabian Peninsula, Rasul, N.M.A., Stewart, I.C.F. (eds), Taylor &amp; Francis – Accepted.</li>
+<li value="46"><strong>Joydas, T.V.</strong>, Rakhesh, M., Hussain, J.F., Asharaf, T.T.M., Manikandan, K.P., Das, P.B., Alnuwairah, M.A., Al-Suwailem, A., 2024. Chapter 9. Fish larvae distribution in the western Arabian Gulf: Spatio-temporal patterns in relation to water column characteristics. In: Coral reefs and associated marine fauna around the Arabian Peninsula, Rasul, N.M.A., Stewart, I.C.F. (eds), Taylor &amp; Francis – Accepted.</li>
+<li value="45">Manokaran, A., <strong>Joydas, T.V.</strong>, Abrogueña, J.B.R., Manikandan, K., Ajmal Khan, S., Al-Suwailem, A., 2024. Chapter 14: Community structure and spatial variations of benthic crustaceans of the western Arabian Gulf. In: Coral reefs and associated marine fauna around the Arabian Peninsula, Rasul, N.M.A., Stewart, I.C.F. (eds), Taylor &amp; Francis – Accepted.</li>
+<li value="44">Kolchar, R., <strong>Joydas, T.V.</strong>, Heinle, M., Pavithratha, S., Ashraf, T.T.M., Manikandan, K.P., Qurban, M.A., Al-Suwailem, A., 2024. Chapter 20: Phytoplankton community dynamics in the Western Arabian Gulf: Spatial and seasonal trends. In: Coral reefs and associated marine fauna around the Arabian Peninsula, Rasul, N.M.A., Stewart, I.C.F. (eds), Taylor &amp; Francis – Accepted.</li>
+</ol></details>
+<details><summary>2023</summary><ol class="pubs">
+<li value="43">Lin, Y-J., Heinle, M.J., Al-Musabeh, A., Gopalan, J., Vasanthi, T.D., Panickan, P., Hamade, T., Pulido, B., <strong>Joydas, T.V.</strong>, Shepherd, B., 2023. Coral reefs in the northeastern Saudi Arabian Red Sea are resilient to mass mortality events. Marine Pollution Bulletin, 197, 115693.</li>
+<li value="42"><strong>Joydas, T.V.</strong>, Qurban, M.A., Borja, A., Manokaran, S., Manikandan, K.P., Rabaoui, L.J., Garmendia, J.M., Asharaf, T.T.M., Ayranci, K., Shemsi, A.M., Mohammed, S., Basali, A.U., Panickan, P., Nazeer, Z., Lyla, P.S., Ajmal Khan, S., Krishnakumar, P.K., 2023. Ecological status of macrobenthic communities in the Saudi waters of the western Arabian Gulf. Regional Studies in Marine Science, 57, 102751.</li>
+</ol></details>
+<details><summary>2022</summary><ol class="pubs">
+<li value="41">Ranju, R., <strong>Joydas, T.V.</strong>, Damodaran, R., 2022. Unilocular calcareous benthic foraminifera from the deep-sea sediments of the Bay of Bengal. Regional Studies in Marine Science, 55, 102558.</li>
+<li value="40">Rabaoui, L., Yacoubi, L., Lin, Y-J., <strong>Joydas, T.V.</strong>, Qurban, M.A., Premlal, P., Gopalan, J., Nazeer, Z., Vijayakumaran, M., Ajmal Khan, S., Roa-Ureta, R.H., 2022. Ecology, life history, and fisheries potential of the flathead lobster (Thenus orientalis) in the Arabian Gulf. Fisheries Bulletin, 120(2), 125-137. doi: 10.7755/FB.120.2.3</li>
+<li value="39">Abdul Jaleel, K.U., Parameswaran, U.V., Gopal, A., Manokaran, S., <strong>Joydas, T.V.</strong>, 2022. Chapter 8: Spatio-temporal variations in the benthic communities along the coast. In: Ecology and Biodiversity of Benthos, Godson, P.S., Vincent, S.G.T., Krishnakumar, S. (eds), Elsevier, p 287-313. <a href="https://doi.org/10.1016/B978-0-12-821161-8.00003-9" target="_blank" rel="noopener">https://doi.org/10.1016/B978-0-12-821161-8.00003-9</a>.</li>
+<li value="38">Manokaran, S., <strong>Joydas, T.V.</strong>, Ajmal Khan, S., 2022. Chapter 6: Physico-chemical factors regulating marine benthos structure and function. In: Ecology and Biodiversity of Benthos, Godson, P.S., Vincent, S.G.T., Krishnakumar, S. (eds), Elsevier., p 209-250. <a href="https://doi.org/10.1016/B978-0-12-821161-8.00005-2" target="_blank" rel="noopener">https://doi.org/10.1016/B978-0-12-821161-8.00005-2</a></li>
+</ol></details>
+<details><summary>2021</summary><ol class="pubs">
+<li value="37">Nazeer, Z., Khan, S.A., Manikandan, K., Manokaran, S., Hsu, H.H., <strong>Joydas T.V.</strong>, Lyla, P.S., 2021. Macrofaunal assemblages in the intertidal area of Saudi Arabian Gulf coast. Regional Studies in Marine Science, 47, 101954. <a href="https://doi.org/10.1016/j.rsma.2021.101954" target="_blank" rel="noopener">https://doi.org/10.1016/j.rsma.2021.101954</a></li>
+<li value="36">Rabaoui, L., Roa-Ureta, Yacoubi, L., Lin, Y-J., Maneja, R., <strong>Joydas, T.V.</strong>, Panickan, P., Gopalan, J., Loughland, R.A., Prihartato, P.K, Qassem, A., Hikmawan, T., Lopez, B.D., Qurban, M.A., 2021. Diversity, distribution, and abundance of marine mammals along the Saudi waters of the Arabian Gulf: update from a multi-method approach. Frontiers in Marine Science DOI: 10.3389/fmars.2021.687445</li>
+<li value="35">Rabaoui, L., Yacoubi, L., Lin, Y-J., <strong>Joydas, T.V.</strong>, Maneja, R.H., Dagoy, J., Qurban, M.A., Roa-Ureta, R.H., 2021. Distribution, abundance, and life history traits of the blue swimming crab Portunus segnis (Forskal, 1775) in the Saudi waters of the Arabian Gulf. Regional Studies in Marine Science DOI: 10.1016/j.rsma.2021.101895</li>
+<li value="34"><strong>Joydas, T.V.</strong>, Manokaran, S., M.A., Borja, Rabaoui, L., Manikandan, K.P., Asharaf, T.T.M., Aarif, K.M., Hussain, S., Baig, H., Shoeb, M., Krishnakumar, P.K., Qurban, M.A., 2021. A baseline quantitative assessment of deep-sea benthic fauna of the Gulf of Aqaba (Northern Saudi Arabia, Red Sea), Marine Pollution Bulletin, <a href="https://doi.org/10.1016/j.marpolbul.2021.112028" target="_blank" rel="noopener">https://doi.org/10.1016/j.marpolbul.2021.112028</a>.</li>
+<li value="33">Manokaran, S., <strong>Joydas, T.V.</strong>, Qurban, M.A., Cheruvathur, L.L., Kariyathil, T.J., Basali, A.U., Ajmal Khan, S., Al-Suwailem, A., 2021. Baseline patterns of structural and functional diversity of benthic amphipods in the western Arabian Gulf, Marine Pollution Bulletin, <a href="https://doi.org/10.1016/j.marpolbul.2021.112054" target="_blank" rel="noopener">https://doi.org/10.1016/j.marpolbul.2021.112054</a>.</li>
+<li value="32">Cziesielski, M.J., Duarte, C.M., Aalismail, N., Al-Hafedh, Y., Anton, A., Baalkhuyur, F., Baker, A.C., Balke, T., Baums, I.B., Berumen, M., Chalastani, V.I., Cornwell, B., Daffonchio, D., Diele, K., Ehtsaam, F., Gattuso, J-P., He, S., Lovelock, C.E., McLeod, E., Macreadie, P.I., Marba, N., Martin, C., Muniz-Barreto, M., Kirshnakumar, K.P., Prihartato, P., Rabaoui, L., Saderne, V., Schmidt-Roach, S., Suggett, D.J., Sweet, M., Statton, J., Teicher, S., Trevathan-Tackett, S.M., <strong>Joydas, T.V.</strong>, Yahya, R., Aranda, M., 2021. Investing in Blue Natural Capital to secure a future for the Red Sea ecosystems. Frontiers in Marine Science - Ocean Solutions, vol 7, Article 603722; doi: 10.3389/fmars.2020.603722.</li>
+</ol></details>
+<details><summary>2020</summary><ol class="pubs">
+<li value="31">Qurban, M.A., Krishnakumar, P.K., <strong>Joydas, T.V.</strong>, Manikandan, K.P., T.T.M. Ashraf, Goutham, S.S., Thiyagarajan, D., He, S., Cairns, S.D., 2020. Discovery of deep-water coral frameworks in the northern Red Sea waters of Saudi Arabia. Scientific Reports, 10, 15356, <a href="https://doi.org/10.1038/s41598-020-72344-5" target="_blank" rel="noopener">https://doi.org/10.1038/s41598-020-72344-5</a>.</li>
+<li value="30">Abrogueña, J.B.R., <strong>Joydas, T.V.</strong>, Manokaran, P., Cali, N.A., Alcaria, J., Shoeb, M., 2020. Structure and composition of the macrobenthic community associated to shallow mangrove-seagrass habitat along the southern Red Sea coast, Saudi Arabia. Egyptian Journal of Aquatic Research, 47, 61-66, <a href="https://doi.org/10.1016/j.ejar.2020.10.001" target="_blank" rel="noopener">https://doi.org/10.1016/j.ejar.2020.10.001</a>.</li>
+<li value="29">Amao, A.O., Qurban, M.A., Kaminski, M.A., <strong>Joydas, T.V.</strong>, Manikandan, P.K., Frontalini, F., 2020. Dataset showing the abundance and distribution of benthic foraminifera in relation to marine sediment parameters from western Arabian Gulf. Data in brief, 28, 105014 <a href="https://doi.org/10.1016/j.dib.2019.105014" target="_blank" rel="noopener">https://doi.org/10.1016/j.dib.2019.105014</a></li>
+</ol></details>
+<details><summary>2019</summary><ol class="pubs">
+<li value="28">Amao, A.O., Qurban, M.A., Kaminski, M.A., <strong>Joydas, T.V.</strong>, Manikandan, P.K., Frontalini, F., 2019. A baseline investigations of benthic foraminifera in relation to marine sediments parameters in western parts of the Arabian Gulf. Marine Pollution Bulletin, 146, 751-766 <a href="https://www.sciencedirect.com/science/article/pii/S0025326X19305181" target="_blank" rel="noopener">https://www.sciencedirect.com/science/article/pii/S0025326X19305181</a></li>
+<li value="27">Lozano-Cortes, D., <strong>Joydas, T.V.</strong>, Abdulkader, K., Krishnakumar, P.K., Qurban, M.A., 2019. Marine invertebrates colonizing a causeway in the Marine offshore oilfield, Saudi Arabia. Marine Biodiversity, <a href="https://doi.org/10.1007/s12526-019-00969-5" target="_blank" rel="noopener">https://doi.org/10.1007/s12526-019-00969-5</a>.</li>
+<li value="26"><strong>Joydas, T.V.</strong>, Krishnakumar, P.K., Pope, M., Manikandan, K.P., 2019. Chapter 3.4. Intertidal mud habitats. In: Al-Abdulkader, K., Loughland, R.A., Qurban, M.A. (eds.) Ecosystems and Biodiversity of the Arabian Gulf - Saudi Arabian Waters: 50 years of Marine Research. Saudi Aramco and King Fahd University of Petroleum and Minerals, p142-162. ISBN: 978-603-02-7862-6.</li>
+<li value="25">Al-Shaibani, A.M., Loughland, R.A., <strong>Joydas, T.V.</strong>, 2019. Chapter 3.2. Sabkha systems in the Arabian Gulf. In: Al-Abdulkader, K., Loughland, R.A., Qurban, M.A. (eds.) Ecosystems and Biodiversity of the Arabian Gulf - Saudi Arabian Waters: 50 years of Marine Research. Saudi Aramco and King Fahd University of Petroleum and Minerals, p100-114. ISBN: 978-603-02-7862-6.</li>
+<li value="24">Qurban, M.A., <strong>Joydas, T.V.</strong>, Manikandan, K.P., Abroguena, J.B.R., Duarte, C.M., 2019. Chapter 3.6. Seagrass. In: Al-Abdulkader, K., Loughland, R.A., Qurban, M.A. (eds.) Ecosystems and Biodiversity of the Arabian Gulf - Saudi Arabian Waters: 50 years of Marine Research. Saudi Aramco and King Fahd University of Petroleum and Minerals, p193-221. ISBN: 978-603-02-7862-6.</li>
+<li value="23"><strong>Joydas, T.V.</strong>, Borja, A., 2019. Chapter 3.8. Benthic ecosystem (soft and hard substrata). In: Al-Abdulkader, K., Loughland, R.A., Qurban, M.A. (eds.) Ecosystems and Biodiversity of the Arabian Gulf - Saudi Arabian Waters: 50 years of Marine Research. Saudi Aramco and King Fahd University of Petroleum and Minerals, p222-253. ISBN: 978-603-02-7862-6.</li>
+<li value="22">Rabaoui, L., Abdulqader, E., Maneja, R.H., <strong>Joydas, T.V.</strong>, 2019. Chapter 4.2. Marine invertebrates. In: Al-Abdulkader, K., Loughland, R.A., Qurban, M.A. (eds.) Ecosystems and Biodiversity of the Arabian Gulf - Saudi Arabian Waters: 50 years of Marine Research. Saudi Aramco and King Fahd University of Petroleum and Minerals, p365-385. ISBN: 978-603-02-7862-6.</li>
+<li value="21"><strong>Joydas, T.V.</strong>, Qurban, M.A., Basali, A.U., Nazeer, Z., Lopez, M., Manokaran, S., Cali, N.A., 2019. Chapter 15: Benthic communities in the deep-sea environments of the Red Sea. In: Bijoy Nandan, S., Priyaja, P., Jayachandran, P.R. (Eds), Compendium on Advances in Benthic Studies: Souvenir of International Conference on Benthos (ICB 2019). Directorate of Public Relations and Publications, CUSAT, Kochi, India, 163–172. ISBN 978-81-936217-6-9.</li>
+<li value="20">Rabaoui, L., Lin, Y.L., Roa-Ureta, R.H., Dagova, J., <strong>Joydas, T.V.</strong>, Borja, A., Muxika, I., Franco, J., Al-Abdulkader, K., Loughland, R., Alnazry, H., Qurban, M.A., 2019. Recovery of benthic communities from small-scale shrimp trawling, operating on a six-month season, assessed using ecological indices. Ecological Indicators, 99, 299-309.</li>
+<li value="19"><strong>Joydas, T.V.</strong>, Qurban, M.A.B., Karuppasamy, M., Rabaoui, L., Krishnakumar, P.K., 2019. Spatial patterns of standing stock and diversity of macrobenthic communities in the Red Sea. In: Rasul, N.M.A., Stewart, I.C.F. (Eds), Oceanography and Biological Aspects of the Red Sea, Springer Oceanography, 355-366, DOI: 10.1007/978-3-319-99417-8_19.</li>
+</ol></details>
+<details><summary>2015–2018</summary><ol class="pubs">
+<li value="18"><strong>Joydas, T.V.</strong>, Qurban, M.A., Ali, S.M., Albarau, J.F., Rabaoui, L., Manikandan, K.P., Ashraf, M., Papadopoulos, V.P., Giacobbe, S., Krishnakumar, P.K., 2018. Macrobenthic community structure in the deep waters of the Red Sea. Deep-Sea Research Part I, 137: 38-56.</li>
+<li value="17"><strong>Joydas, T.V.</strong>, M.A. Qurban, A. Borja, P.K. Krishnakumar, A. Al-Suwailem, 2017. Macrobenthic community structure in the northwestern Arabian Gulf, twelve years after the 1991 Oil Spill. Frontiers in Marine Science - Marine Ecosystem Ecology, 4 (Aug) 248, doi: 10.3389/fmars.2017.00248.</li>
+<li value="16">Krishnakumar, P.K., Qurban, M.A., Stiboller, M., Nachman, K.E., <strong>Joydas, T.V.</strong>, Manikandan, K.P., Mushir, S.A., Francesconi, K.A., 2016. Arsenic and arsenic species in shellfish and finfish from the western Arabian Gulf and consumer health risk assessment. Science of the Total Environment, 566-567: 1235-1244.</li>
+<li value="15">Feebarani, J., <strong>Joydas, T.V.</strong>, Damodaran, R., Borja, A., 2016. Benthic quality assessment in a naturally- and human-stressed tropical estuary. Ecological Indicators, 67: 380-390.</li>
+<li value="14">Rabaoui, L., Yu-Jia Lin, Qurban, M.A., Maneja, R.H., Franco, J., <strong>T.V. Joydas</strong>, Panickan, P., Al-Abdulkader, K., Roa-Ureta, R.H., 2015. Patchwork of oil and gas facilities in Saudi waters of the Arabian Gulf has the potential to enhance local fisheries production. ICES Journal of Marine Science, 72 (8), pp. 2398-2408.</li>
+<li value="13"><strong>Joydas, T.V.</strong>, Mohammad A. Qurban, K.P. Manikandan, T.T.M. Ashraf, S.M. Ali, Khaled Al-Abdulkader, Ali Qasem, P.K. Krishnakumar, 2015. Status of macrobenthic communities in the hypersaline waters of the Gulf of Salwa, Arabian Gulf. Journal of Sea Research, 99: 34-46.</li>
+</ol></details>
+<details><summary>2010–2014</summary><ol class="pubs">
+<li value="12">Qurban, M.A., Krishnakumar, P.K., <strong>Joydas, T.V.</strong>, Manikandan, K.P., Ashraf, T.T.M., Quadri, S.I., Wafar, M., Qasem, A., Cairns, S.D., 2014. In-situ observation of deep water corals in the northern Red Sea waters of Saudi Arabia. Deep-Sea Research Part 1, 89: 35-43.</li>
+<li value="11"><strong>Joydas, T.V.</strong>, Damodaran, R., 2014. Infaunal macrobenthos of the oxygen-minimum zone on the Indian western continental shelf. Marine Ecology, 35: 22-35</li>
+<li value="10"><strong>Joydas, T.V.</strong>, Damodaran, R., 2013. Testing depth-related multivariate patterns of macrofauna on the Indian continental shelf using reduced taxonomic resolution and data transformation. Journal of the Marine Biological Association of the United Kingdom, 93 (1): 37-45.</li>
+<li value="9"><strong>Joydas, T.V.</strong>, Mohammad A. Qurban, Abdulaziz Al-Suwailem, Krishnakumar, P.K., Nazeer, Z., Cali, N.A., 2012. Macrobenthic community structure in the northern Saudi waters of the Gulf, fourteen years after the 1991 oil spill. Marine Pollution Bulletin, 64: 325-335.</li>
+<li value="8">Mohammed Ali Qurban, Krishnakumar, P.K., <strong>Joydas, T.V.</strong>, Mohamed Ashraf, T.T., Manikandan, K.P., Abdulkader, K.A., Loughland, R.A., 2011. Overview of Saudi Arabia's Gulf marine habitats. Chapter 2. In: K.A. Abdulkader &amp; R.A. Loughland (Eds), Marine Atlas of the Saudi Arabian Waters of the Arabian Gulf Published by Saudi Aramco, Dhahran, Saudi Arabia, pp. 17-32.</li>
+<li value="7"><strong>Joydas, T.V.</strong>, Krishnakumar, P.K., Qurban, M., Ali, S.M., Al-Suwailem, A., Al-Abdulkhader, K., 2011. Status of macrobenthic community of Manifa - Tanajib Bay System of Saudi Arabia based on a once-off sampling event. Marine Pollution Bulletin, 62: 1249-1260.</li>
+<li value="6">Sajan, S., <strong>Joydas, T.V.</strong>, Damodaran, R., 2010. Depth-related patterns of meiofauna on the Indian continental shelf are conserved at reduced taxonomic resolution. Hydrobiologia, 652: 39-47.</li>
+<li value="5">Sajan, S., <strong>Joydas, T.V.</strong>, Damodaran, R., 2010. Meiofauna of the western continental shelf of India, Arabian Sea. Estuarine Coastal and Shelf Science, 86: 665-674.</li>
+</ol></details>
+<details><summary>2001–2009</summary><ol class="pubs">
+<li value="4"><strong>Joydas, T.V.</strong>, Jayalakshmi, K.V., Damodaran, R., 2009. Polychaete community structure of Indian west coast shelf, Arabian Sea. Current Science, 97 (5): 634-636.</li>
+<li value="3"><strong>Joydas, T.V.</strong>, Damodaran, R., 2009. Infaunal macrobenthos along the shelf waters of the west coast of India. Indian Journal of Marine Sciences, 38(2): 191-204.</li>
+<li value="2">Singh, A. D., Nisha, N.R., <strong>Joydas, T.V.</strong>, 2005. Distribution patterns of recent pteropods in surface sediments of the western continental margin of India. Journal of Micropalaeontology, 24: 39–54.</li>
+<li value="1"><strong>Joydas, T.V.</strong>, Radhakrishnan, C.K., 2002. Mud crab landings at Vypeen Island - Cochin. Journal of Zoological Society of Kerala, vol. 10 (1&amp;2): 95-98.</li>
+</ol></details>
+<h2>Conference papers and posters</h2>
+<details open><summary>2025</summary><ol class="pubs">
+<li value="49">Jayachandran, P. R., <strong>Joydas, T. V.</strong>, Manokaran, S., Gopi, J., Mantodi, J., Manikandan, K. P., Thattathazhath, M. A., Ali, Q. M., Alghamdi, H., &amp; Lozano-Cortés, D. (2025, October 23). Trait-based assessment of polychaete community function and ecosystem resilience in the Saudi waters of the Arabian Gulf. Living Data 2025, Bogotá, Colombia. <a href="https://livingdata2025.com" target="_blank" rel="noopener">https://livingdata2025.com</a></li>
+<li value="48">Gopi, J., <strong>Joydas, T. V.</strong>, Jayachandran, P. R., Manokaran, S., Dixit, S., Manikandan, K. P., and Pulido, B. (2025) "Profiling Soil Microbial Diversity in Arid Sabkhas of NEOM, Saudi Arabia, Using 16S and 18S rRNA-Based eDNA Metabarcoding." Living Data 2025 / Datos Vivos 2025: Program and Abstracts, Session 7008165, Bogotá, Colombia, October 23–24, 2025, p. 685.</li>
+<li value="47">Gopi, J., Kachiprath, B., Antony, C., Mohandas, S., Solomon, S., Raju, S., <strong>Joydas, T.</strong>, Philip, R., 2025. BMC-019 - Identification of halophilic phage genomes from a solar saltern through shotgun sequencing: a metagenomic study. New Biotechnology, 85, 144-145. <a href="https://doi.org/10.1016/j.nbt.2024.08.138" target="_blank" rel="noopener">https://doi.org/10.1016/j.nbt.2024.08.138</a></li>
+</ol></details>
+<details><summary>2024</summary><ol class="pubs">
+<li value="46">Jayachandran, P. R., Jima, M., <strong>Joydas, T. V.</strong>, Oliver, P. G., &amp; Bijoy Nandan, S. (2024). Invasion history and status of <em>Mytella strigata</em> (Hanley, 1843) in Indian waters. Paper presented at the IV International Young Researchers Conference on Invasive Species, 15–16 July 2024. <a href="https://iyrcis.webs.uvigo.es/assets/files/Book-ofAbstractsIyrCIS2024FINAL.pdf" target="_blank" rel="noopener">https://iyrcis.webs.uvigo.es/assets/files/Book-ofAbstractsIyrCIS2024FINAL.pdf</a></li>
+<li value="45">Gopi J., Kachiprath B., Antony C. P., Mohandas S. P., Solomon S., Raju S., <strong>Joydas T. V.</strong>, and Philip R. (2024). Identification of Halophilic Phage Genomes from a Solar Saltern through Shotgun Sequencing: A Metagenomic Study. Biotechnology to Mitigate Climate Change, BMC-019-139. European Congress on Biotechnology (ECB2024), conducted 30 June - 3 July 2024, Rotterdam, Netherlands.</li>
+<li value="44">Jayachandran, P. R., <strong>Joydas, T. V.</strong>, Borja, A., Manokaran, S., Franco, J., Garmendia, J. M., Gopi, J., Manikandan, K. P., Asharaf, T. M., Maneja, R. H., Qasem, A. M., Alghamdi, H., Lozano-Cortés, D., Krishnakumar, P. K., Qurban, M. A., &amp; Alhems, L. (2024). The application of benthic biotic indices for ecological status assessment in the Saudi waters of the Western Arabian Gulf. In Proceedings of the 7th International Congress on Water, Waste and Energy Management (WWEM-24), Lisbon, Portugal, 24–26 July 2024 (p. 40). <a href="https://wastewater-europe.eu/wp-content/uploads/2024/07/WWEM24-PROGRAM-VERSION-LIMPIA-7.pdf" target="_blank" rel="noopener">https://wastewater-europe.eu/wp-content/uploads/2024/07/WWEM24-PROGRAM-VERSION-LIMPIA-7.pdf</a></li>
+<li value="43">Begum, M., Madhusoodhanan, R., <strong>Joydas, T.V.</strong>, Asharaf, T.T.M., Alnuwairah, M., Ramakrishnan, S., Manikandan, K.P., Al-Suwailem, A., 2024. Biodiversity of mesozooplankton in the oligotrophic hypersaline waters of the Western Arabian Gulf. Paper for the 17th International Coastal Symposium (ICS 2024), 22–26 September 2024, Doha, Qatar (published in Journal of Coastal Research, SI 113).</li>
+<li value="42">Sen, S., Abouelresh, M.O., AL-Musabeh, A., AL-Ismail, F.S., Pulido, B., <strong>Joydas, T.V.</strong>, Geoheritage Assessment of Geosites in NEOM, Saudi Arabia: in the perspective of Geotourism and Geoconservation. <a href="https://doi.org/10.5194/egusphere-egu24-21798" target="_blank" rel="noopener">https://doi.org/10.5194/egusphere-egu24-21798</a>. Paper presented in the EGU General Assembly 2024 held on 14-19 April, 2024, Vienna, Austria.</li>
+<li value="41">Neelavannan, K., Abdurahiman, K.P, Gopalan, J., Rajeeshkumar, M.P., Premlal, P., Jawad, M.D., Sudhanshu, D., Omer, R.R., Abdul, A.B., Abdullah, Y.E., Hassan, A.H., Mujtaba, E.A., Manikandan, K.P., <strong>Joydas, T.V.</strong>, Maneja, R.H., Luai M. Alhems, 2024. Assessment of Anthropogenic Litter Pollution in Mangrove Ecosystem in the Western Arabian Gulf along the Saudi Arabian Coast. Poster presentation in Scientific Meeting on the Sedimentology of Plastics: State of the Art and Future Directions, March 18–19, 2024, hosted by the Royal Society in the United Kingdom.</li>
+<li value="40">Jima, M., Jayachandran, P. R., <strong>Joydas, T. V.</strong>, &amp; Bijoy Nandan, S. (2024). Insights into the taxonomic composition, distribution, and diversity of benthic foraminiferans in the Arctic fjords of the Svalbard Archipelago. Abstract submitted to ECSA 60, Implementing Science-Based Solutions and Strategies for Coastal Resilience, 2–5 September 2024, Hangzhou, China.</li>
+<li value="39">Sivasankar R., Rajaneesh, K.M., Das, P.B., Heinle, M., Flandez, A.V.B., Dixit, S., Alnuwairah, M.A., Begum, M., <strong>Joydas, T.V.</strong>, 2024. Spatial variation of plankton community in the north-eastern Red Sea, Saudi Arabia. Poster presented at the International Conference, The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS), held on January 30 and 31, 2024, organized by the Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia.</li>
+<li value="38">Jayachandran, P.R., <strong>Joydas, T.V.</strong>, Manokaran, S., Gopi, J., Rafeeq, M., Belarmino, I.B., Begum, M., Hussain, S.A., Asharaf, M., Manikandan, K.P., Krishnakumar, P.K., Qurban, M.A., 2024. Benthic ecological status assessment of the western Arabian Gulf. Poster presented at the International Conference, The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS), held on January 30 and 31, 2024, organized by the Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia.</li>
+<li value="37">Gopi, J., Manokaran, S., Jayachandran, P.R., Abouelresh, M., Khan, R., Al-Jedani, M., Al-Dossary, A., Sivasankar, R., Asharaf, M., Manikandan K.P., <strong>Joydas, T.V.</strong>, 2024. Environmental DNA metabarcoding as a tool for biodiversity assessment and monitoring. Poster presented at the International Conference, The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS), held on January 30 and 31, 2024, organized by the Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia.</li>
+<li value="36">Asharaf, M., Rafeeq, M., Asiri, Y., Lindo, R., Vasanthi, T.D., Rajaneesh, K.M., AlDossary, A., Alnuwairah, M.A., Manikandan, K.P., <strong>Joydas, T.V.</strong>, 2024. Circulation and wave characteristics of the coastal and offshore Saudi waters of the Arabian Gulf. Poster presented at the International Conference, The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS), held on January 30 and 31, 2024, organized by the Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia.</li>
+<li value="35">Manikandan, K.P., Rafeeq, M., Asiri, Y., Belarmino, Ian, B., <strong>Joydas, T.V.</strong>, Asharaf, M., Al-Ghamdi, H., Qasem, A., Lozano, D., 2024. Data mooring buoys in the Arabian Gulf: Monitoring Marine Health and Protecting Economic Integrity. Poster presented at the International Conference, The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS), held on January 30 and 31, 2024, organized by the Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia.</li>
+<li value="34">Manikandan, K.P., Rafeeq, M., Asiri, Y., Akurathi, V., <strong>Joydas, T.V.</strong>, Asharaf, M., Alonso-Martirena, A., Pereira, B., Al-Ghamdi, H., Langodan, S., Qasem, A., 2024. High-frequency Radar (HF Radar) in the Arabian Gulf: Unlocking Ocean Dynamics and Enhanced Maritime Safety. Poster presented at the International Conference, The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS), held on January 30 and 31, 2024, organized by the Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia.</li>
+<li value="33">Abouelresh, M.O., Sen, S., Babalola, L., Chan, S.A., Almusabeh, A., Naveen Kumar, V., Manokaran, S., Panickan, P., Nazal, M.K., <strong>Joydas, T.V.</strong>, 2024. Geological Characteristics of Intertidal and Sabkha Depositional Systems in NEOM. Poster presented at the International Conference, The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS), held on January 30 and 31, 2024, organized by the Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia.</li>
+<li value="32">Veettil, N.K., Subbusamy, G., Almusabeh, A., Jukhthar, A., Bawazeer, A., Sen, S., Abouelresh, M.O., <strong>Joydas, T.V.</strong>, 2024. Distribution and Conservation Importance of IUCN Red Listed Vulnerable tree, <em>Prunus korshinskyi.</em> Poster presented at the International Conference, The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS), held on January 30 and 31, 2024, organized by the Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia.</li>
+<li value="31">Sen, S., Abouelresh, M.O., Almusabeh, A., Veettil, N.K., Subbusamy, G., Jukhthar A., Manikandan, K., Al-Ismail, F., Pulido, B., <strong>Joydas, T.V.</strong>, 2024. Prospects of Geoheritage and Geotourism in NEOM, Saudi Arabia. Poster presented at the International Conference, The Green Sustainable Future in the Kingdom of Saudi Arabia (GiKS), held on January 30 and 31, 2024, organized by the Applied Research Center for Environment and Marine Studies, King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia.</li>
+</ol></details>
+<details><summary>2020–2023</summary><ol class="pubs">
+<li value="30">Maneja, R.H., Flandez, A.V.B., Aarif, K.M., Alcaria, J.F.A., Basali, A.U., Das, P.B., Al-Mosawi, M, Panickan, P., Al-Aseef, H.B.A.A., Al-Jedani, M.S., Al-Musawi, A.M.M., Jukhdar, A.A., Hamade, T., Shepherd, B., <strong>Joydas, T.V.</strong>, 2023. Coastal avifauna along the beach transects of Red Sea coast and two islands of NEOM. International Conference on the Marine Environment of the Red Sea. November 13-15, 2023. KAUST, Thuwal, Saudi Arabia.</li>
+<li value="29">Abdulla, C.P., Asharaf, T.T.M., Aboobacker, V.M., Manikandan, K.P., <strong>Joydas, T.V.</strong>, 2023. Features of mean and extreme wind speeds over northern Red Sea: a renewable energy source for sustainable future. Paper presented at "The 4th International Sustainability Conference 2023" held on 30 – 31 October 2023 (ISC 2023), Qatar University, Qatar.</li>
+<li value="28"><strong>Joydas, T.V.</strong>, Manokaran, S., Lin, Y-J., Heinle, M.J., Manikandan, K.P., Maneja, R.H., Nazal, M.K., Qashqari, M., Cortes, D.L., Gilchrist, P., The implementation of eDNA research in the Saudi waters of the Arabian Gulf. Paper presented at the online workshop 'Application of Environmental DNA (eDNA) in Marine Biodiversity Assessments' held on 24th &amp; 25th October 2022, organized by the Center for Environment and Marine Studies, KFUPM, Dhahran, Saudi Arabia.</li>
+<li value="27"><strong>Joydas, T.V.</strong>, 2020. Biodiversity and ecological status of benthic communities in the Saudi waters of the Arabian Gulf. Paper presented at the online workshop, 'Vistas of Biodiversity in the Arabian Gulf' held on 16th &amp; 17th November 2020, by Center for Environment and Water, Research Institute, KFUPM, Dhahran, Saudi Arabia.</li>
+</ol></details>
+<details><summary>2014–2019</summary><ol class="pubs">
+<li value="26"><strong>Joydas, T.V.</strong>, 2019. Benthic communities in the deep-sea environments of the Red Sea. Invited talk in the International Conference on Benthos, held on March 6 – 8, 2019, at Cochin University of Science and Technology, Kerala, India.</li>
+<li value="25"><strong>Joydas, T.V.</strong>, Qurban, M.A., Manokaran, S., Basali, A.U., Rabaoui, L., Manikandan, K.P., Ashraf, M., Krishnakumar, P.K., Borja, A., 2019. Benthic quality assessment in the Saudi waters of the Arabian Gulf. Paper presented in the Petro Environment 2019 (9th Symposium on Environmental Progress in the Petroleum &amp; Petrochemical Industry), held on 19-21 February 2019 at Khobar, Saudi Arabia.</li>
+<li value="24">Feebarani, J., <strong>Joydas, T.V.</strong>, Damodaran, R., Borja, A., 2017. Assessing benthic health status of Cochin backwaters using AMBI and M-AMBI. Paper presented at the UGC &amp; KSCSTE sponsored National Seminar on "Marine Ecosystem Health (MEH-2017)" on 16th &amp; 17th March 2017, Department of Marine Biology, Microbiology &amp; Biochemistry, School of Marine Sciences, CUSAT, Kochi, Kerala, India.</li>
+<li value="23"><strong>Joydas, T.V.</strong>, Qurban, M.A., Ali, S.M., Alb ., Lopez, M., Rabaoui, L., Manikandan, K.P., Krishnakumar, P.K., 2016. Deep-sea macrobenthic communities in the Red Sea. Paper presented at the International Conference on the Marine Environment of the Red Sea 2016 (ICMERS-2) held on 14 - 16 November 2016, KAUST, Thuwal, Saudi Arabia.</li>
+<li value="22"><strong>Joydas, T.V.</strong>, Qurban, M.A., Krishnakumar, P.K., Rabaoui, L., Manikandan, K.P., Ashraf, T.T.M., Saji, A.P., Lopez, M., 2016. Responses of macrobenthic communities to hypersaline and high temperature conditions: An example from the Arabian Gulf. Paper presented at the International Marine Conservation Congress 2016 (IMCC4) held on 31 July - 05 August, 2016 at St. John's Newfoundland and Labrador, Canada.</li>
+<li value="21">Qurban, M.A., Krishnakumar, P.K., <strong>Joydas, T.V.</strong>, Manikandan, K.P., Ashraf, T.T.M., 2016. Deep water corals thriving under the high temperature and salinity regime of the northern Red Sea. Paper presented at the International Marine Conservation Congress 2016 (IMCC4) held on 31 July - 05 August, 2016 at St. John's Newfoundland and Labrador, Canada.</li>
+<li value="20">Krishnakumar, P.K., Qurban, M.A., Lindo, R., <strong>Joydas, T.V.</strong>, Al-Abdulkader, Lin, J.Y., Raboui, L., Roa-Ureta, R. Status of coral reefs surviving in the hottest waters of the western Arabian Gulf. Paper presented at the International Marine Conservation Congress 2016 (IMCC4) held on 31 July - 05 August, 2016 at St. John's Newfoundland and Labrador, Canada.</li>
+<li value="19"><strong>Joydas, T.V.</strong>, Qurban, M.A., Hall, J., Krishnakumar, P.K., Manikandan, K.P., Al-Abdulkader, K., Borja, A., 2016. Macrobenthic community assessment in the vicinity of offshore wells and platforms in the western Arabian Gulf. Paper presented at the Petro Environment 2016 (8th Symposium and Exhibition on Environmental Progress in the Petroleum and Petrochemical Industry), held on 22-24 February, 2016 at Dammam, Saudi Arabia.</li>
+<li value="18">Qurban, M.A., Al-Abdulkader, K., Hall, J., Krishnakumar, P.K., Manikandan, P.K., Vicente, J.A., <strong>Joydas, T.V.</strong>, Franco, J., Adolfo, U., 2016. Biomonitoring of environmental contaminants in the offshore environment of western Arabian Gulf. Paper presented at the Petro Environment 2016 (8th Symposium and Exhibition on Environmental Progress in the Petroleum and Petrochemical Industry), held on 22-24 February, 2016 at Dammam, Saudi Arabia.</li>
+<li value="17">Krishnakumar, P.K., Qurban, M.A., Sforzini, S., Shemsi, A.M., <strong>Joydas, T.V.</strong>, Manikandan, K.P., Viarengo, A., 2016. Assessing the utility of biomarkers linked to chemical contaminants in clams for coastal pollution monitoring. Paper presented at the Petro Environment 2016 (8th Symposium and Exhibition on Environmental Progress in the Petroleum and Petrochemical Industry), held on 22-24 February, 2016 at Dammam, Saudi Arabia.</li>
+<li value="16"><strong>Joydas, T.V.</strong>, Mohammad A. Qurban, A. Borja, P.K. Krishnakumar, Abdulaziz Al-Suwailem, 2015. Macrobenthic community status 12 years after the 1991 Gulf Oil Spill incident. Paper presented in the 18th International Symposium on Pollutant Responses in Marine Organisms (PRIMO18) held in Trondheim, Norway on 24-27 May, 2015.</li>
+<li value="15">Krishnakumar, P.K., M.A. Qurban, <strong>T.V. Joydas</strong>, K.P. Manikandan, A.M. Shemsi and K. Rehman. The assessment of environmental contamination along the Arabian Gulf coast of Saudi Arabia using biomarker approach in the clam <em>Meretrix meretrix</em>. Paper presented in the 18th International Symposium on Pollutant Responses in Marine Organisms (PRIMO18) held in Trondheim, Norway on 24-27 May, 2015.</li>
+<li value="14">Lotfi Rabaoui, Yu-Jia Lin, Mohammad A. Qurban, Rommel H. Maneja, Javier Franco, <strong>Thadickal V. Joydas</strong>, Premlal Panickan, Khaled Al-Abdulkader, Rubén H. Roa-Ureta, 2015. On the Positive Ecological Effect of Oil and Gas Facilities on Fish and Invertebrate Communities in Saudi Waters of the Arabian Gulf. Paper presented on 2nd International Conference on Fisheries, Aquaculture and Environment in the Indian Ocean held in Muscat, Oman on 24-26 February 2015.</li>
+<li value="13"><strong>Joydas, T.V.</strong>, Mohammad A. Qurban, P.K. Krishnakumar, K.P. Manikandan, T.T.M. Ashraf, Ian B.M. Belarmino, Khaled Al-Abdulkader, 2014. Macrobenthic communities in the deep-sea environments of the northern Red Sea. Paper presented at the International Conference on the Marine Environment of the Red Sea, ICMERS-2014, held at King Abdulaziz University, Jeddah, Saudi Arabia on 10-12 November 2014.</li>
+<li value="12">Manikandan, K.P., Mohammad Qurban, <strong>T.V. Joydas</strong>, 2014. Assessment of metal pollution and sediment quality in the northern Red sea of Saudi Arabia using pollution load index and Geoaccumulation index. Paper presented at the International Conference on the Marine Environment of the Red Sea, ICMERS-2014, held at King Abdulaziz University, Jeddah, Saudi Arabia on 10-12 November 2014.</li>
+<li value="11">Mohammad Qurban, P.K. Krishnakumar, <strong>T.V. Joydas</strong>, K.P. Manikandan, Ali Qasem, Stephen. D Cairns, 2014. Deep-water corals in the northern Red Sea waters of Saudi Arabia - an underwater evaluation and assessment. Paper presented at the International Conference on the Marine Environment of the Red Sea, ICMERS-2014, held at King Abdulaziz University, Jeddah, Saudi Arabia on 10-12 November 2014.</li>
+<li value="10">Lin, Y.J., L. Rabaoui, M.A. Qurban, P.K. Krishnakumar, R. Lindo, J.C. McCain, K. Al-Abdulkader, <strong>T.V. Joydas</strong>, R. H. Roa-Ureta, 2014. Decadal trends of Saudi Arabian Gulf coral reef fish and macroinvertebrate communities connected to regime shift in coral reef coverage. Paper presented at the International Conference on the Marine Environment of the Red Sea, ICMERS-2014, held at King Abdulaziz University, Jeddah, Saudi Arabia on 10-12 November 2014.</li>
+<li value="9"><strong>Joydas, T.V.</strong>, Ali Qasem, Khaled Al-Abdulkader, P.K. Krishnakumar, Mohammad A. Qurban, 2014. Impact of oil-related constructional activities on marine benthic communities: case studies. Paper presented at the Petro Environment 2014 (7th Symposium and Exhibition on Environmental Progress in the Petroleum and Petrochemical Industry) held at Al-Khobar, KSA, on 24-26 February 2014.</li>
+</ol></details>
+<details><summary>2001–2012</summary><ol class="pubs">
+<li value="8">Manikandan, K.P., M.A. Qurban, <strong>T.V. Joydas</strong>, M. Wafar &amp; P.K. Krishnakumar, The need to quantify the loss of marine life in desalination plants. Paper presented at the Arwadex 2012, 10th Water desalination conference in the Arab countries held at Riyadh, KSA, on 8-11 April, 2012</li>
+<li value="7">Qurban, M.A., <strong>T.V. Joydas</strong>, K.P. Manikandan, P.K. Krishnakumar, M. Wafar, 2011. Oil-related activities and environmental concerns in the Gulf. Paper presented at the 20th Joint GCC- Japan Environment Symposium (Challenges for a Sustainable Environment in the Oil and Gas Industry) held at Abu Dhabi, UAE, on 22-24 Nov, 2011.</li>
+<li value="6"><strong>Joydas, T.V.</strong>, M. A. Qurban, P.K. Krishnakumar, A. Al-Suwailem &amp; K. Al-Abdulkader, 2011. Status of macrobenthic communities in the Manifa-Tanajib Bay System (Saudi Arabia), fifteen years after the 1991 oil spill. Paper presented at Gulf II: an international conference on the State of the Gulf Ecosystem held at Kuwait City, Kuwait on 7-9 February 2011.</li>
+<li value="5"><strong>Joydas, T.V.</strong> &amp; R. Damodaran, 2010. Influence of oxygen-minimum zone on infaunal macrobenthos on the western continental margin of India. In: Indian Ocean Marine Living Resources, Book of abstracts (Eds. G.V.M. Gupta et al.), Center for Marine Living Resources and Ecology, Ministry of Earth Sciences, Kochi, 69 pp.</li>
+<li value="4">Ganesh, T., <strong>T.V. Joydas</strong>, A.V. Raman &amp; R. Damodaran, 2010. Soft-bottom Macrobenthos Community Structure: Comparing India's north East shelf and the Arabian Sea. In: Indian Ocean Marine Living Resources, Book of abstracts (Eds. G.V.M. Gupta et al.), Center for Marine Living Resources and Ecology, Ministry of Earth Sciences, Kochi, 73 pp.</li>
+<li value="3">Krishnakumar, P. K., <strong>T.V. Joydas</strong>, S. P. Abdulsali, L. Reynaldo, T. M. Qurban, A. Al-Suwailem &amp; K. A. Abdulkhader, 2010. Diversity of coral reef fish assemblages from the western Arabian Gulf (Saudi Arabia). Paper presented at Enviro Arabia held at Bahrain on 18-21 April 2010.</li>
+<li value="2">Krishnakumar, P. K., <strong>T.V. Joydas</strong>, R. T. Lindo, R. Magellanes, N. A. Cali, P. A. Saji, M. Manikandan &amp; M. B. Qurban, 2010. Biodiversity of coral reefs along the Gulf coast of Saudi Arabia. Paper presented at Earth Day Seminars held at Royal Commission, Jubail, Saudi Arabia on 5th June 2010.</li>
+<li value="1"><strong>Joydas, T.V.</strong> &amp; R. Damodaran, 2001. Macrobenthic polychaetes of the shelf waters of the west coast of India. Paper presented at IAPSO/IABO Ocean Odyssey Conference, held at Mar Del Plata, Argentina on 21-28 October, 2001.</li>
+</ol></details>
+</section>
+<section id="cruises" class="page" aria-labelledby="h-cruises">
+<h1 id="h-cruises">Cruise Participation</h1>
+
+<p>I have sailed on research cruises in the Arabian Sea, the Red Sea and the Arabian Gulf, and was Chief Scientist on two Red Sea cruises of the Greek research vessel R/V Aegaeo.</p>
+<div class="table-wrap"><table><thead><tr><th>Sea</th><th>Vessel</th><th>Cruise</th><th>Role</th></tr></thead><tbody><tr><td>Red Sea</td><td>R/V Aegaeo (Hellenic Centre for Marine Research, HCMR)</td><td>March 2015</td><td><strong>Chief Scientist</strong></td></tr><tr><td>Red Sea</td><td>R/V Aegaeo (HCMR)</td><td>June–July 2014</td><td><strong>Chief Scientist</strong></td></tr><tr><td>Red Sea</td><td>R/V Aegaeo (HCMR)</td><td>2013</td><td>Participant</td></tr><tr><td>Red Sea</td><td>R/V Aegaeo (HCMR)</td><td>2012</td><td>Participant</td></tr><tr><td>Arabian Gulf</td><td>R/V Al-Gosaibi</td><td>2002</td><td>Participant</td></tr><tr><td>Arabian Sea</td><td>FORV Sagar Sampada (India)</td><td>Cruise Nos. 149, 160, 162, 177 and 192A <mark class="todo">[add years]</mark></td><td>Participant</td></tr></tbody></table></div>
+<p><mark class="todo">[Optional: one or two lines per cruise — the area surveyed, the purpose and a highlight — with photos from on board.]</mark></p>
+</section>
+<section id="links" class="page" aria-labelledby="h-links">
+<h1 id="h-links">Links</h1>
+
+<h2>Research profiles</h2>
+<ul>
+<li><strong>Google Scholar</strong> — <a href="https://scholar.google.com/citations?user=_a9_d8MAAAAJ&amp;hl=en" target="_blank" rel="noopener">scholar.google.com/citations?user=_a9_d8MAAAAJ</a></li>
+<li><strong>ResearchGate</strong> — <a href="https://www.researchgate.net/profile/TV_Joydas2" target="_blank" rel="noopener">researchgate.net/profile/TV_Joydas2</a></li>
+<li><strong>ORCID</strong> — <a href="https://orcid.org/0000-0002-6725-4094" target="_blank" rel="noopener">orcid.org/0000-0002-6725-4094</a></li>
+<li><strong>Web of Science (peer-review record)</strong> — <a href="https://www.webofscience.com/wos/author/record/F-1809-2015" target="_blank" rel="noopener">webofscience.com/wos/author/record/F-1809-2015</a></li>
+</ul>
+<h2>Professional</h2>
+<ul>
+<li><strong>LinkedIn</strong> — <a href="https://www.linkedin.com/in/thadickal-joydas-00649836/" target="_blank" rel="noopener">linkedin.com/in/thadickal-joydas-00649836</a></li>
+<li><strong>National Center for Wildlife (NCW)</strong> — <a href="https://www.ncw.gov.sa/en" target="_blank" rel="noopener">ncw.gov.sa</a></li>
+</ul>
+<h2>Contact</h2>
+<ul>
+<li><strong>E-mail</strong> — <a href="mailto:t.joydas@ncw.gov.sa">t.joydas@ncw.gov.sa</a> · <a href="mailto:joydastv@gmail.com">joydastv@gmail.com</a></li>
+</ul>
+</section>
+<footer>&copy; 2026 Thadickal V. Joydas &middot; Last updated December 2026</footer>
+</main>
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-page]'));
+  var side = document.getElementById('side');
+  var btn = document.getElementById('menu-btn');
+  function show() {
+    var id = (location.hash || '#home').slice(1);
+    if (!document.getElementById(id) || !document.getElementById(id).classList.contains('page')) id = 'home';
+    pages.forEach(function (p) { p.classList.toggle('current', p.id === id); });
+    links.forEach(function (a) { if (a.dataset.page === id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    var h = document.querySelector('#' + id + ' h1');
+    document.title = (id === 'home' ? '' : h.textContent + ' – ') + 'Thadickal V. Joydas';
+    side.classList.remove('open'); btn.setAttribute('aria-expanded', 'false');
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', show);
+  btn.addEventListener('click', function () {
+    var open = side.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  show();
+  // Publication search
+  var box = document.getElementById('pubsearch'), count = document.getElementById('pubcount');
+  if (box) box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase(), shown = 0;
+    document.querySelectorAll('#publications details').forEach(function (d) {
+      var any = false;
+      d.querySelectorAll('li').forEach(function (li) {
+        var hit = !q || li.textContent.toLowerCase().indexOf(q) > -1 || d.querySelector('summary').textContent.indexOf(q) > -1;
+        li.hidden = !hit; if (hit) { any = true; shown++; }
+      });
+      d.hidden = !any; if (q && any) d.open = true;
+    });
+    count.textContent = q ? shown + (shown === 1 ? ' publication matches' : ' publications match') : '';
+  });
+})();
+</script>
+</body>
+</html>
