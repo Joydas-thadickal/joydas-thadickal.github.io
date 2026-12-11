@@ -93,6 +93,30 @@ ol.pubs li::marker { color: var(--muted); font-weight: 600; }
 
 footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); max-width: 820px; }
 
+/* Photo galleries */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 170px; gap: 10px; margin: 10px 0 0; }
+.gallery.two { grid-template-columns: 1fr 1fr; grid-auto-rows: 220px; }
+.gallery figure { margin: 0; border-radius: 8px; overflow: hidden; background: #E8EFEE; }
+.gallery .big { grid-column: span 2; grid-row: span 2; }
+.gallery .wide { grid-column: 1 / -1; grid-row: span 2; }
+.gallery a { display: block; height: 100%; }
+.gallery img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* Photo viewer */
+.lb { position: fixed; inset: 0; z-index: 50; display: none; align-items: center; justify-content: center; background: rgba(8,20,28,.92); padding: 56px 64px; }
+.lb.open { display: flex; }
+.lb img { max-width: 100%; max-height: 100%; border-radius: 6px; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+.lb button { position: absolute; border: 0; background: rgba(255,255,255,.12); color: #fff; cursor: pointer; border-radius: 50%; width: 46px; height: 46px; font: 28px/46px Arial, sans-serif; padding: 0; }
+.lb button:hover { background: rgba(255,255,255,.28); }
+.lb .lb-close { top: 14px; right: 16px; }
+.lb .lb-prev { left: 12px; top: 50%; margin-top: -23px; }
+.lb .lb-next { right: 12px; top: 50%; margin-top: -23px; }
+.lb .lb-count { position: absolute; bottom: 16px; left: 0; right: 0; text-align: center; color: #C9D6DA; font-size: 14px; }
+@media (max-width: 860px) {
+  .gallery, .gallery.two { grid-template-columns: 1fr 1fr; grid-auto-rows: 140px; }
+  .lb { padding: 64px 10px; }
+  .lb .lb-prev, .lb .lb-next { top: auto; bottom: 10px; margin-top: 0; }
+}
+
 /* Small screens */
 @media (max-width: 860px) {
   .side { position: sticky; inset: auto; top: 0; width: auto; padding: 12px 18px; z-index: 5; overflow: visible; }
@@ -189,39 +213,18 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
 
 <div class="table-wrap"><table><thead><tr><th>Year</th><th>Award</th><th>Awarded by</th></tr></thead><tbody><tr><td>2024</td><td><strong>NEOM Social Responsibility Award 2024</strong> — 1st place, Individual track, Environmental sector (14 August 2024)</td><td>NEOM</td></tr><tr><td>2024</td><td><strong>Excellence in Applied Research Team Award</strong> (Best Project Team Award), academic year 2023/2024 (20 May 2024)</td><td>KFUPM</td></tr><tr><td>2022</td><td><strong>Excellence in Applied Research Management Award</strong> (Best Project Manager Award), academic year 2020/2021 (30 May 2022)</td><td>KFUPM</td></tr><tr><td>2022</td><td><strong>KNOWTECH Award-22</strong> for research contribution (1 April 2022)</td><td>Saudi East KNOWTECH (Knowledge &amp; Technology), Risala, Jubail</td></tr><tr><td>2019</td><td><strong>Prof. C.V. Kurian Memorial Award 2019</strong> for contribution to benthic science</td><td>Organizing Committee, International Conference on Benthos, CUSAT, Kochi, India (6–8 March 2019)</td></tr><tr><td>2017</td><td><strong>Top Reviewers Award</strong> for KFUPM (Decision Sciences), September 2017</td><td>Web of Science (Publons)</td></tr><tr><td>2014–2018</td><td><strong>Outstanding Reviewer Awards</strong> — Estuarine, Coastal and Shelf Science (2018), Ecological Indicators (2017), Marine Pollution Bulletin (2016), Continental Shelf Research (2015), Deep-Sea Research Part I (2014)</td><td>Elsevier</td></tr><tr><td>2014–15</td><td><strong>Excellence in Research Award</strong> (Best Researcher Award), 2014–2015</td><td>Research Institute, KFUPM</td></tr><tr><td>2006–2022</td><td><strong>Outstanding Applied Research Team Award</strong> — 2006–07, 2007–08, 2008–09, 2011–12, 2014–15, 2018–19, 2020–21 and 2021–22</td><td>KFUPM</td></tr></tbody></table></div>
 <h2>Photos</h2>
-<style>.gallery{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:170px;gap:10px;margin:10px 0 0}.gallery figure{position:relative;margin:0;border-radius:8px;overflow:hidden;background:#E8EFEE}.gallery .big{grid-column:span 2;grid-row:span 2}.gallery .wide{grid-column:1/-1;grid-row:span 2}.gallery a{display:block;height:100%}.gallery img{display:block;width:100%;height:100%;object-fit:cover}.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:13px;line-height:1.35;color:#fff;background:linear-gradient(transparent,rgba(14,42,58,.88))}@media (max-width:860px){.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:140px}}.lb{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;background:rgba(8,20,28,.92);padding:56px 64px}.lb.open{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5)}.lb button{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;cursor:pointer;border-radius:50%;width:46px;height:46px;font:28px/46px Arial,sans-serif;padding:0}.lb button:hover{background:rgba(255,255,255,.28)}.lb .lb-close{top:14px;right:16px}.lb .lb-prev{left:12px;top:50%;margin-top:-23px}.lb .lb-next{right:12px;top:50%;margin-top:-23px}.lb .lb-count{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#C9D6DA;font-size:14px}@media (max-width:860px){.lb{padding:64px 10px}.lb .lb-prev,.lb .lb-next{top:auto;bottom:10px;margin-top:0}}</style>
 <div class="gallery">
-<figure class="big"><a href="award-01.jpg" target="_blank"><img src="award-01.jpg" alt="Receiving the NEOM Social Responsibility Award trophy" loading="lazy"></a></figure>
-<figure><a href="award-02.jpg" target="_blank"><img src="award-02.jpg" alt="NEOM Social Responsibility Award winners" loading="lazy"></a></figure>
-<figure><a href="award-03.jpg" target="_blank"><img src="award-03.jpg" alt="Receiving the Prof. C.V. Kurian Memorial Award at ICB 2019" loading="lazy"></a></figure>
-<figure><a href="award-04.jpg" target="_blank"><img src="award-04.jpg" alt="KFUPM Excellence Awards ceremony" loading="lazy"></a></figure>
-<figure><a href="award-05.jpg" target="_blank"><img src="award-05.jpg" alt="Receiving an award at KFUPM" loading="lazy"></a></figure>
-<figure><a href="award-06.jpg" target="_blank"><img src="award-06.jpg" alt="Receiving an award at KFUPM" loading="lazy"></a></figure>
-<figure><a href="award-07.jpg" target="_blank"><img src="award-07.jpg" alt="Receiving an award" loading="lazy"></a></figure>
-<figure><a href="award-08.jpg" target="_blank"><img src="award-08.jpg" alt="Receiving an award" loading="lazy"></a></figure>
-<figure><a href="award-10.jpg" target="_blank"><img src="award-10.jpg" alt="Publons profile showing Top peer reviewer" loading="lazy"></a></figure>
-<figure class="wide"><a href="award-09.jpg" target="_blank"><img src="award-09.jpg" alt="Group photo of award recipients at KFUPM" loading="lazy"></a></figure>
+<figure class="big"><a href="award-01.jpg"><img src="award-01.jpg" alt="Receiving the NEOM Social Responsibility Award trophy" loading="lazy"></a></figure>
+<figure><a href="award-02.jpg"><img src="award-02.jpg" alt="NEOM Social Responsibility Award winners" loading="lazy"></a></figure>
+<figure><a href="award-03.jpg"><img src="award-03.jpg" alt="Receiving the Prof. C.V. Kurian Memorial Award at ICB 2019" loading="lazy"></a></figure>
+<figure><a href="award-04.jpg"><img src="award-04.jpg" alt="KFUPM Excellence Awards ceremony" loading="lazy"></a></figure>
+<figure><a href="award-05.jpg"><img src="award-05.jpg" alt="Receiving an award at KFUPM" loading="lazy"></a></figure>
+<figure><a href="award-06.jpg"><img src="award-06.jpg" alt="Receiving an award at KFUPM" loading="lazy"></a></figure>
+<figure><a href="award-07.jpg"><img src="award-07.jpg" alt="Receiving an award" loading="lazy"></a></figure>
+<figure><a href="award-08.jpg"><img src="award-08.jpg" alt="Receiving an award" loading="lazy"></a></figure>
+<figure><a href="award-10.jpg"><img src="award-10.jpg" alt="Publons profile showing Top peer reviewer" loading="lazy"></a></figure>
+<figure class="wide"><a href="award-09.jpg"><img src="award-09.jpg" alt="Group photo of award recipients at KFUPM" loading="lazy"></a></figure>
 </div>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="lb-close" id="lb-close" aria-label="Close">&times;</button><button class="lb-prev" id="lb-prev" aria-label="Previous photo">&lsaquo;</button><img id="lb-img" src="" alt=""><button class="lb-next" id="lb-next" aria-label="Next photo">&rsaquo;</button><p class="lb-count" id="lb-count"></p></div>
-<script>
-(function () {
-  var links = Array.prototype.slice.call(document.querySelectorAll('.gallery a'));
-  var lb = document.getElementById('lb'), img = document.getElementById('lb-img'), count = document.getElementById('lb-count');
-  var i = 0, last = null;
-  function show(n) { i = (n + links.length) % links.length; img.src = links[i].href; img.alt = links[i].querySelector('img').alt; count.textContent = (i + 1) + ' / ' + links.length; }
-  function open(n) { last = document.activeElement; show(n); lb.classList.add('open'); document.body.style.overflow = 'hidden'; document.getElementById('lb-close').focus(); }
-  function close() { lb.classList.remove('open'); document.body.style.overflow = ''; if (last) last.focus(); }
-  links.forEach(function (a, n) { a.addEventListener('click', function (e) { e.preventDefault(); open(n); }); });
-  document.getElementById('lb-close').addEventListener('click', close);
-  document.getElementById('lb-prev').addEventListener('click', function () { show(i - 1); });
-  document.getElementById('lb-next').addEventListener('click', function () { show(i + 1); });
-  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
-  document.addEventListener('keydown', function (e) {
-    if (!lb.classList.contains('open')) return;
-    if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') show(i - 1); else if (e.key === 'ArrowRight') show(i + 1);
-  });
-})();
-</script>
 </section>
 <section id="appointments" class="page" aria-labelledby="h-appointments">
 <h1 id="h-appointments">Appointments</h1>
@@ -471,6 +474,19 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
 
 <p>I have sailed on research cruises in the Arabian Sea, the Red Sea and the Arabian Gulf, and was Chief Scientist on two Red Sea cruises of the Greek research vessel R/V Aegaeo.</p>
 <div class="table-wrap"><table><thead><tr><th>Sea</th><th>Vessel</th><th>Cruise</th><th>Role</th></tr></thead><tbody><tr><td>Red Sea</td><td>R/V Aegaeo (Hellenic Centre for Marine Research, HCMR)</td><td>March 2015</td><td><strong>Chief Scientist</strong></td></tr><tr><td>Red Sea</td><td>R/V Aegaeo (HCMR)</td><td>June–July 2014</td><td><strong>Chief Scientist</strong></td></tr><tr><td>Red Sea</td><td>R/V Aegaeo (HCMR)</td><td>2013</td><td>Participant</td></tr><tr><td>Red Sea</td><td>R/V Aegaeo (HCMR)</td><td>2012</td><td>Participant</td></tr><tr><td>Arabian Gulf</td><td>R/V Al-Gosaibi</td><td>2002</td><td>Participant</td></tr><tr><td>Arabian Sea</td><td>FORV Sagar Sampada (India)</td><td>Cruise Nos. 149, 160, 162, 177 and 192A [1996-2001]</td><td>Participant</td></tr></tbody></table></div>
+<h2>Photos</h2>
+<h3>R/V Aegaeo, Red Sea</h3>
+<div class="gallery">
+<figure class="big"><a href="cruise-01.jpg"><img src="cruise-01.jpg" alt="Dr. Joydas beside the ROV on board R/V Aegaeo" loading="lazy"></a></figure>
+<figure><a href="cruise-02.jpg"><img src="cruise-02.jpg" alt="Watching ROV video in the control room of R/V Aegaeo" loading="lazy"></a></figure>
+<figure><a href="cruise-03.jpg"><img src="cruise-03.jpg" alt="On deck of R/V Aegaeo in the Red Sea" loading="lazy"></a></figure>
+<figure class="wide"><a href="cruise-04.jpg"><img src="cruise-04.jpg" alt="Scientific team on deck of R/V Aegaeo" loading="lazy"></a></figure>
+</div>
+<h3>FORV Sagar Sampada, west coast of India</h3>
+<div class="gallery two">
+<figure><a href="cruise-05.jpg"><img src="cruise-05.jpg" alt="Research team beside FORV Sagar Sampada" loading="lazy"></a></figure>
+<figure><a href="cruise-06.jpg"><img src="cruise-06.jpg" alt="Research team on board FORV Sagar Sampada" loading="lazy"></a></figure>
+</div>
 </section>
 <section id="links" class="page" aria-labelledby="h-links">
 <h1 id="h-links">Links</h1>
@@ -530,6 +546,32 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line);
       d.hidden = !any; if (q && any) d.open = true;
     });
     count.textContent = q ? shown + (shown === 1 ? ' publication matches' : ' publications match') : '';
+  });
+})();
+</script>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="lb-close" id="lb-close" aria-label="Close">&times;</button><button class="lb-prev" id="lb-prev" aria-label="Previous photo">&lsaquo;</button><img id="lb-img" src="" alt=""><button class="lb-next" id="lb-next" aria-label="Next photo">&rsaquo;</button><p class="lb-count" id="lb-count"></p></div>
+<script>
+// Photo viewer: opens any gallery photo large, with close (X) and previous/next within the same gallery
+(function () {
+  var lb = document.getElementById('lb'), img = document.getElementById('lb-img'), count = document.getElementById('lb-count');
+  var list = [], i = 0, last = null;
+  function show(n) { i = (n + list.length) % list.length; img.src = list[i].href; img.alt = list[i].querySelector('img').alt; count.textContent = (i + 1) + ' / ' + list.length; }
+  function close() { lb.classList.remove('open'); document.body.style.overflow = ''; if (last) last.focus(); }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('.gallery a') : null;
+    if (!a) return;
+    e.preventDefault(); last = a;
+    list = Array.prototype.slice.call(a.closest('.gallery').querySelectorAll('a'));
+    show(list.indexOf(a)); lb.classList.add('open'); document.body.style.overflow = 'hidden';
+    document.getElementById('lb-close').focus();
+  });
+  document.getElementById('lb-close').addEventListener('click', close);
+  document.getElementById('lb-prev').addEventListener('click', function () { show(i - 1); });
+  document.getElementById('lb-next').addEventListener('click', function () { show(i + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') show(i - 1); else if (e.key === 'ArrowRight') show(i + 1);
   });
 })();
 </script>
